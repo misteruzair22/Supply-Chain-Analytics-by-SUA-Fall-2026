@@ -1,0 +1,81 @@
+Supplier_ID,Supplier_Name,City,Origin,Qualification_Status,Risk_Rating,Segment,Activity_Status,ESG_Certified
+SUP-001,Pak Solutions 01,Rawalpindi,Local,Approved,Medium,Strategic,Inactive,True
+SUP-002,United Engineering 02,Peshawar,Local,Conditional,Low,Large,Active,False
+SUP-003,Blue Engineering 03,Islamabad,Local,Approved,Low,SME,Inactive,False
+SUP-004,National Solutions 04,Multan,Local,Approved,Medium,Large,Inactive,False
+SUP-005,Metro Services 05,Hyderabad,Local,Approved,Medium,Large,Inactive,False
+SUP-006,Blue Supplies 06,Karachi,Local,Approved,Low,Large,Active,True
+SUP-007,Blue Services 07,Peshawar,Import,On Watch,High,SME,Active,False
+SUP-008,National Supplies 08,Quetta,Local,Conditional,High,Large,Active,False
+SUP-009,Atlas Engineering 09,Sialkot,Import,On Watch,High,Large,Active,False
+SUP-010,Crescent Solutions 10,Quetta,Import,Conditional,Medium,Large,Active,True
+SUP-011,Eastern Supplies 11,Karachi,Local,On Watch,High,Large,Active,True
+SUP-012,Prime Services 12,Sialkot,Import,Approved,Low,SME,Active,False
+SUP-013,Pak Solutions 13,Sialkot,Import,Approved,High,Strategic,Active,False
+SUP-014,Prime Engineering 14,Faisalabad,Import,On Watch,Low,Large,Inactive,False
+SUP-015,Atlas Trading 15,Faisalabad,Import,Approved,Medium,Large,Active,True
+SUP-016,Metro Services 16,Multan,Import,Approved,Medium,Strategic,Active,False
+SUP-017,Pak Services 17,Peshawar,Import,Approved,Medium,Strategic,Active,True
+SUP-018,Indus Trading 18,Peshawar,Local,On Watch,Medium,SME,Active,False
+SUP-019,Prime Engineering 19,Lahore,Local,Approved,Low,SME,Active,False
+SUP-020,Indus Trading 20,Islamabad,Local,Conditional,Low,Strategic,Active,False
+SUP-021,National Services 21,Sialkot,Local,Conditional,High,Strategic,Active,False
+SUP-022,United Services 22,Hyderabad,Local,Approved,Low,SME,Active,False
+SUP-023,United Industrial 23,Peshawar,Import,Approved,Low,SME,Active,True
+SUP-024,Prime Services 24,Lahore,Import,Conditional,Medium,Strategic,Inactive,False
+SUP-025,Prime Solutions 25,Peshawar,Import,Approved,High,SME,Active,False
+SUP-026,Blue Supplies 26,Quetta,Import,Approved,Medium,Strategic,Active,True
+SUP-027,Blue Engineering 27,Hyderabad,Local,On Watch,High,Strategic,Active,True
+SUP-028,Indus Trading 28,Sialkot,Import,Approved,High,Strategic,Active,True
+SUP-029,Metro Solutions 29,Multan,Import,On Watch,Medium,Large,Inactive,True
+SUP-030,National Engineering 30,Faisalabad,Import,Approved,High,Large,Active,True
+SUP-031,Blue Solutions 31,Rawalpindi,Local,Approved,High,SME,Inactive,True
+SUP-032,National Trading 32,Peshawar,Local,Approved,Low,Strategic,Active,True
+SUP-033,National Solutions 33,Peshawar,Import,Conditional,Low,Large,Inactive,True
+SUP-034,Crescent Engineering 34,Rawalpindi,Import,Approved,Medium,Strategic,Active,True
+SUP-035,Prime Industrial 35,Islamabad,Import,Approved,High,Strategic,Inactive,True
+SUP-036,Prime Trading 36,Sialkot,Import,Approved,Medium,SME,Inactive,True
+SUP-037,Prime Engineering 37,Rawalpindi,Local,Approved,Medium,Strategic,Inactive,False
+SUP-038,Indus Services 38,Rawalpindi,Import,Approved,Low,Large,Active,True
+SUP-039,Indus Engineering 39,Faisalabad,Local,Approved,Low,SME,Active,False
+SUP-040,National Trading 40,Islamabad,Import,Conditional,Low,Large,Inactive,False
+SUP-041,Indus Engineering 41,Rawalpindi,Local,Conditional,High,Strategic,Active,True
+SUP-042,Pak Services 42,Islamabad,Local,On Watch,High,Large,Active,False
+SUP-043,Indus Solutions 43,Islamabad,Import,Approved,Medium,Strategic,Active,False
+SUP-044,Atlas Supplies 44,Hyderabad,Local,Approved,Low,Strategic,Active,True
+SUP-045,Pak Engineering 45,Karachi,Import,Approved,Low,SME,Inactive,True
+SUP-046,United Services 46,Islamabad,Local,Conditional,Low,SME,Active,True
+SUP-047,Blue Engineering 47,Sialkot,Local,On Watch,Medium,SME,Active,False
+SUP-048,United Solutions 48,Islamabad,Local,Approved,High,Large,Active,True
+SUP-049,Eastern Engineering 49,Hyderabad,Import,On Watch,Low,Large,Active,True
+SUP-050,Pak Services 50,Rawalpindi,Import,On Watch,Medium,SME,Active,False
+SUP-051,Pak Supplies 51,Quetta,Import,Approved,High,Large,Active,True
+SUP-052,Eastern Solutions 52,Islamabad,Local,Approved,Low,Large,Active,False
+SUP-053,Blue Engineering 53,Peshawar,Import,Approved,High,Strategic,Inactive,False
+SUP-054,Prime Services 54,Karachi,Import,Approved,Low,Strategic,Active,True
+SUP-055,Metro Supplies 55,Rawalpindi,Import,Approved,Low,Strategic,Active,True
+SUP-056,Pak Supplies 56,Lahore,Import,Approved,Medium,Large,Active,False
+SUP-057,Prime Trading 57,Peshawar,Local,On Watch,Low,Strategic,Inactive,True
+SUP-058,Prime Trading 58,Quetta,Local,Approved,High,SME,Inactive,False
+SUP-059,Metro Engineering 59,Peshawar,Import,Conditional,High,SME,Active,False
+SUP-060,Pak Supplies 60,Hyderabad,Local,On Watch,Medium,Large,Inactive,False
+SUP-061,Crescent Engineering 61,Multan,Import,Approved,Medium,Strategic,Active,False
+SUP-062,Blue Trading 62,Islamabad,Import,Approved,Low,Strategic,Active,True
+SUP-063,Eastern Services 63,Multan,Import,Approved,Medium,SME,Active,True
+SUP-064,Crescent Industrial 64,Islamabad,Import,Approved,High,Large,Active,False
+SUP-065,Atlas Engineering 65,Lahore,Import,Approved,Low,SME,Inactive,False
+SUP-066,United Supplies 66,Karachi,Local,On Watch,Low,SME,Active,False
+SUP-067,Pak Trading 67,Hyderabad,Import,Approved,Low,Strategic,Active,False
+SUP-068,Blue Solutions 68,Islamabad,Local,Conditional,Medium,SME,Inactive,False
+SUP-069,Pak Trading 69,Lahore,Local,Conditional,Low,SME,Active,False
+SUP-070,Pak Supplies 70,Faisalabad,Local,Conditional,Medium,SME,Active,True
+SUP-071,United Industrial 71,Quetta,Local,Approved,Low,Strategic,Active,True
+SUP-072,Metro Services 72,Quetta,Local,Approved,High,SME,Active,False
+SUP-073,National Industrial 73,Multan,Local,On Watch,High,SME,Active,False
+SUP-074,Pak Trading 74,Islamabad,Import,Approved,High,Strategic,Active,True
+SUP-075,Blue Supplies 75,Lahore,Import,Approved,High,Large,Active,False
+SUP-076,United Solutions 76,Islamabad,Import,Approved,Medium,Strategic,Active,False
+SUP-077,Blue Engineering 77,Faisalabad,Local,Conditional,Medium,Large,Active,False
+SUP-078,Atlas Industrial 78,Quetta,Local,Conditional,High,Strategic,Active,False
+SUP-079,United Industrial 79,Rawalpindi,Import,Approved,Low,Large,Inactive,True
+SUP-080,National Solutions 80,Rawalpindi,Local,Conditional,Medium,Strategic,Active,False
