@@ -1,0 +1,4 @@
+material_id,daily_mean_recalculated,daily_sd_recalculated,sigma_DLT_recalculated,safety_stock_at_95pct,ROP_at_95pct,EOQ_unrounded,source
+MAT-CVT,10.399452804377566,1.8023423804402885,150.7251040281127,248,1184,18.466712790370984,Recomputed independently from generated daily data and policy inputs
+MAT-BODY,10.399452804377566,1.8023423804402885,75.84592343915921,125,593,17.955019899274223,Recomputed independently from generated daily data and policy inputs
+MAT-ENG-BLOCK,10.399452804377566,1.8023423804402885,125.76579001069187,207,987,15.321738260828413,Recomputed independently from generated daily data and policy inputs

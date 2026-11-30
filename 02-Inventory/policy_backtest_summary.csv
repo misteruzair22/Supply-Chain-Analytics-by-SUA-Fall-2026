@@ -1,0 +1,3 @@
+policy,demand_units,fulfilled_units,stockout_days,average_inventory_units,orders_placed,holding_cost_PKR,ordering_cost_PKR,shortage_exposure_PKR,estimated_total_relevant_cost_PKR,weighted_fill_rate
+Baseline,232091,230802,77,10538.478142076503,3323,172374892.39452055,10007241.79,4195332.0,186577466.18452057,0.9944461439693913
+Improved,232091,231436,58,12382.174863387978,3378,216001575.79178086,10168921.78,2013780.0,228184277.57178083,0.9971778311093493

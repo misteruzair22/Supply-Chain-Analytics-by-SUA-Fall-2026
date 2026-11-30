@@ -1,0 +1,9 @@
+primary_material_id,alternate_material_id,alternate_description,usage_conversion_factor,approval_status,provenance_tag,source_or_assumption
+MAT-ENG-SENS,ALT-MAT-ENG-SENS,Qualified-equivalent placeholder for Engine sensors and control subcomponents,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-TRN-MOUNT,ALT-MAT-TRN-MOUNT,Qualified-equivalent placeholder for Transmission and engine mounting set,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-SUBFRAME,ALT-MAT-SUBFRAME,Qualified-equivalent placeholder for Front/rear subframe and cross-member set,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-BATT,ALT-MAT-BATT,Qualified-equivalent placeholder for 12V battery,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-SEAT,ALT-MAT-SEAT,Qualified-equivalent placeholder for Front and rear seat set,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-TYRE,ALT-MAT-TYRE,Qualified-equivalent placeholder for Tyre,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-GLASS-R,ALT-MAT-GLASS-R,Qualified-equivalent placeholder for Rear windshield,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval
+MAT-FAST,ALT-MAT-FAST,Qualified-equivalent placeholder for Fastener and clip kit,1.0,NOT APPROVED - engineering validation required,ASSUMED,Placeholder only; do not purchase/use without technical and quality approval

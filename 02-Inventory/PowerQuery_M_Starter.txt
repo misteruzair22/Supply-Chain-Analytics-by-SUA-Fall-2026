@@ -1,0 +1,65 @@
+# Power Query M starter
+# 1) Create a blank query named fnImportCSV and paste this function.
+(FileName as text) as table =>
+let
+    FolderPath = "C:\REPLACE_WITH_YOUR_EXTRACTED_FOLDER",
+    Source = Folder.Files(FolderPath),
+    Match = Table.SelectRows(Source, each [Name] = FileName),
+    Binary = Match{0}[Content],
+    Csv = Csv.Document(Binary, [Delimiter=",", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+    Headers = Table.PromoteHeaders(Csv, [PromoteAllScalars=true])
+in
+    Headers
+
+# 2) Create one query per CSV, using examples:
+# Demand_Daily
+let
+    Source = fnImportCSV("demand_daily.csv"),
+    Types = Table.TransformColumnTypes(Source,{
+        {"date", type date}, {"sku", type text}, {"location_id", type text},
+        {"gross_demand", Int64.Type}, {"fulfilled_demand", Int64.Type},
+        {"lost_sales", Int64.Type}, {"stockout_flag", Int64.Type}
+    })
+in
+    Types
+
+# Inventory_Daily
+let
+    Source = fnImportCSV("inventory_daily.csv"),
+    Types = Table.TransformColumnTypes(Source,{
+        {"date", type date}, {"sku", type text}, {"location_id", type text},
+        {"opening_stock", Int64.Type}, {"receipts", Int64.Type},
+        {"issues", Int64.Type}, {"adjustments", Int64.Type},
+        {"closing_stock", Int64.Type}, {"inventory_position", Int64.Type}
+    })
+in
+    Types
+
+# PO_Lines
+let
+    Source = fnImportCSV("replenishment_orders.csv"),
+    Types = Table.TransformColumnTypes(Source,{
+        {"order_date", type date}, {"expected_receipt_date", type date},
+        {"actual_receipt_date", type date}, {"material_id", type text},
+        {"ordered_qty", Int64.Type}, {"unit_cost_PKR", Currency.Type},
+        {"po_value_PKR", Currency.Type}
+    })
+in
+    Types
+
+# Product_BOM
+let
+    Source = fnImportCSV("product_and_bom.csv"),
+    Types = Table.TransformColumnTypes(Source,{
+        {"material_id", type text}, {"product_sku", type text},
+        {"quantity_per_parent", type number}, {"gross_usage", type number},
+        {"unit_cost_PKR", Currency.Type}
+    })
+in
+    Types
+
+# 3) Repeat the same pattern for costs_and_policy.csv, suppliers_master.csv,
+# sites_and_locations.csv, exceptions.csv, purchase_requisitions.csv,
+# rfq_quotes.csv, goods_receipts.csv and mro_purchase_orders.csv.
+# 4) Load fact tables to the Data Model and create one-to-many relationships using
+# stable keys. Never merge daily facts to multiple PO/RFQ/GRN rows before aggregation.

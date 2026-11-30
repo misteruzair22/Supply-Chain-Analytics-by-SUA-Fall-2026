@@ -1,0 +1,15 @@
+{
+  "daily_sku_location_observations": 24854,
+  "date_start": "2024-01-01",
+  "date_end": "2025-12-31",
+  "unique_skus": 34,
+  "unique_locations": 1,
+  "material_skus": 33,
+  "supplier_archetypes": 12,
+  "purchase_order_lines": 6953,
+  "exception_records": 377,
+  "validation_passes": 13,
+  "validation_failures": 0,
+  "bom_version": "1.0",
+  "random_seed": 42
+}

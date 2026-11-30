@@ -1,0 +1,9 @@
+let
+    Source = Folder.Files("C:\\REPLACE_WITH_YOUR_FOLDER_PATH"),
+    CsvOnly = Table.SelectRows(Source, each Text.Lower([Extension]) = ".csv"),
+    AddParsed = Table.AddColumn(CsvOnly, "Parsed", each Csv.Document([Content],[Delimiter=",",Encoding=65001,QuoteStyle=QuoteStyle.Csv])),
+    Keep = Table.SelectColumns(AddParsed,{"Name","Parsed"}),
+    Expanded = Table.ExpandTableColumn(Keep,"Parsed",Table.ColumnNames(Keep{0}[Parsed])),
+    Promoted = Table.PromoteHeaders(Expanded,[PromoteAllScalars=true])
+in
+    Promoted

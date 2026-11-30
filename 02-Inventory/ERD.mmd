@@ -1,0 +1,15 @@
+erDiagram
+    PRODUCT ||--o{ BOM_LINE : contains
+    BOM_HEADER ||--o{ BOM_LINE : versions
+    MATERIAL ||--o{ BOM_LINE : component
+    MATERIAL ||--o{ DEMAND_DAILY : demanded
+    LOCATION ||--o{ DEMAND_DAILY : observed_at
+    MATERIAL ||--o{ INVENTORY_DAILY : stocked_as
+    LOCATION ||--o{ INVENTORY_DAILY : stored_at
+    MATERIAL ||--o{ REPLENISHMENT_ORDER : purchased
+    SUPPLIER ||--o{ REPLENISHMENT_ORDER : supplies
+    MATERIAL ||--|| COST_POLICY : policy
+    SUPPLIER ||--o{ LEAD_TIME : performance
+    MATERIAL ||--o{ LEAD_TIME : leadtime_for
+    EQUIPMENT ||--o{ EQUIPMENT_MRO_LINK : consumes
+    MATERIAL ||--o{ EQUIPMENT_MRO_LINK : mro_item

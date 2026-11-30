@@ -1,0 +1,378 @@
+exception_id,date,material_id,location_id,exception_type,quantity_affected,severity,resolution,provenance_tag
+EX-0000001,2024-05-11,MAT-CVT,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000002,2024-06-09,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000003,2024-08-21,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000004,2024-08-27,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000005,2024-10-04,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000006,2024-11-09,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000007,2024-11-23,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000008,2024-11-26,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000009,2025-01-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000010,2025-03-22,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000011,2025-04-29,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000012,2025-05-27,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000013,2025-06-05,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000014,2025-06-16,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000015,2025-08-14,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000016,2025-10-25,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000017,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000018,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000019,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000020,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000021,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000022,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000023,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000024,2025-12-31,MAT-CVT,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000025,2024-02-16,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000026,2024-02-25,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000027,2024-03-27,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000028,2024-04-28,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000029,2024-05-18,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000030,2024-09-09,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000031,2024-10-19,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000032,2024-12-21,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000033,2025-03-12,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000034,2025-03-21,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000035,2025-04-29,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000036,2025-05-01,MAT-BODY,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000037,2025-06-16,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000038,2025-09-06,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000039,2025-09-24,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000040,2025-09-30,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000041,2025-10-07,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000042,2025-12-05,MAT-BODY,HCAR-PLANT-WH,Partial supplier delivery,4,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000043,2024-04-09,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000044,2024-04-28,MAT-ENG-BLOCK,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000045,2024-06-19,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000046,2024-06-21,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000047,2024-11-08,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000048,2024-11-23,MAT-ENG-BLOCK,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000049,2024-12-13,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000050,2025-01-06,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000051,2025-01-27,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000052,2025-02-01,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000053,2025-02-28,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000054,2025-03-01,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000055,2025-08-02,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000056,2025-09-06,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000057,2025-10-07,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000058,2025-12-27,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000059,2025-12-31,MAT-ENG-BLOCK,HCAR-PLANT-WH,Partial supplier delivery,3,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000060,2024-03-04,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000061,2024-04-13,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000062,2024-05-25,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000063,2024-07-08,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000064,2024-08-10,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000065,2024-10-07,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000066,2024-11-21,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000067,2024-11-28,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000068,2025-01-11,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000069,2025-01-26,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000070,2025-02-07,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000071,2025-06-21,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000072,2025-06-25,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000073,2025-09-11,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000074,2025-09-17,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000075,2025-10-05,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000076,2025-10-17,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000077,2025-11-22,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000078,2025-12-27,MAT-SEAT,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000079,2024-03-26,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000080,2024-04-23,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000081,2024-06-07,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000082,2024-06-09,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000083,2024-06-16,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000084,2024-09-03,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000085,2024-09-20,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000086,2025-01-18,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000087,2025-07-19,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000088,2025-08-14,MAT-SUSP,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000089,2025-09-26,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000090,2025-11-23,MAT-SUSP,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000091,2025-12-31,MAT-SUSP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000092,2024-01-21,MAT-TYRE,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000093,2024-02-02,MAT-TYRE,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000094,2024-05-05,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000095,2024-07-06,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000096,2024-11-10,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000097,2024-11-18,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000098,2025-01-18,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000099,2025-01-20,MAT-TYRE,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000100,2025-04-23,MAT-TYRE,HCAR-PLANT-WH,Partial supplier delivery,21,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000101,2024-05-22,MAT-HVAC,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000102,2024-11-09,MAT-HVAC,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000103,2025-10-10,MAT-HVAC,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000104,2025-12-18,MAT-HVAC,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000105,2024-03-12,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000106,2024-03-17,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000107,2024-05-22,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000108,2024-06-01,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000109,2024-06-28,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000110,2024-08-01,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000111,2024-08-07,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000112,2024-12-22,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000113,2025-02-22,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000114,2025-03-26,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000115,2025-03-26,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000116,2025-07-04,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000117,2025-07-17,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000118,2025-11-17,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000119,2025-12-31,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000120,2025-12-31,MAT-BRAKE,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000121,2024-02-17,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000122,2024-04-18,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000123,2024-05-11,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000124,2024-06-06,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000125,2024-08-17,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000126,2024-08-31,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000127,2024-11-08,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000128,2025-03-19,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000129,2025-05-16,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000130,2025-06-04,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000131,2025-09-21,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000132,2025-09-29,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000133,2025-10-04,MAT-DOOR,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000134,2025-10-29,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000135,2025-12-05,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000136,2025-12-31,MAT-DOOR,HCAR-PLANT-WH,Partial supplier delivery,24,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000137,2024-01-07,MAT-DASH,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000138,2024-05-31,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000139,2024-06-14,MAT-DASH,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000140,2024-08-18,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000141,2025-01-06,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000142,2025-02-02,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000143,2025-02-27,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000144,2025-06-14,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000145,2025-07-07,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000146,2025-09-15,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000147,2025-10-17,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000148,2025-10-24,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000149,2025-10-25,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000150,2025-12-23,MAT-DASH,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000151,2024-01-27,MAT-AIRBAG,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000152,2024-01-29,MAT-AIRBAG,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000153,2024-04-06,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000154,2024-05-13,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000155,2024-05-13,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000156,2024-05-17,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000157,2024-05-23,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000158,2024-10-08,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000159,2024-10-20,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000160,2024-12-02,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000161,2025-02-05,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000162,2025-05-15,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000163,2025-05-24,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000164,2025-07-05,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000165,2025-07-11,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000166,2025-08-23,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000167,2025-08-27,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000168,2025-09-05,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000169,2025-11-12,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000170,2025-12-05,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000171,2025-12-31,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000172,2025-12-31,MAT-AIRBAG,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000173,2024-02-11,MAT-ENG-HEAD,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000174,2024-03-17,MAT-ENG-HEAD,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000175,2024-05-22,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000176,2024-07-21,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000177,2024-07-28,MAT-ENG-HEAD,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000178,2024-08-30,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000179,2024-09-08,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000180,2024-09-21,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000181,2024-10-06,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000182,2024-10-24,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000183,2024-11-21,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000184,2024-12-30,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000185,2025-03-10,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000186,2025-07-06,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000187,2025-08-11,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000188,2025-09-07,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000189,2025-09-18,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000190,2025-10-23,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000191,2025-12-24,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000192,2025-12-31,MAT-ENG-HEAD,HCAR-PLANT-WH,Partial supplier delivery,5,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000193,2024-05-19,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000194,2024-06-28,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000195,2024-08-15,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000196,2024-09-13,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000197,2025-03-02,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000198,2025-04-04,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000199,2025-06-12,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000200,2025-07-18,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000201,2025-09-17,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000202,2025-10-28,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000203,2025-12-31,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000204,2025-12-31,MAT-ECU,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000205,2024-03-24,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000206,2024-03-28,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000207,2024-04-27,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000208,2024-05-03,MAT-SUBFRAME,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000209,2024-06-03,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000210,2024-06-27,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000211,2024-11-08,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000212,2025-02-24,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000213,2025-03-13,MAT-SUBFRAME,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000214,2025-03-27,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000215,2025-05-14,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000216,2025-08-05,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000217,2025-09-21,MAT-SUBFRAME,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000218,2024-02-18,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000219,2024-02-22,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000220,2024-03-13,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000221,2024-04-13,MAT-WHEEL,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000222,2024-04-24,MAT-WHEEL,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000223,2024-05-01,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000224,2024-05-21,MAT-WHEEL,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000225,2024-07-12,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000226,2024-10-14,MAT-WHEEL,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000227,2024-10-16,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000228,2024-10-20,MAT-WHEEL,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000229,2024-11-13,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000230,2025-01-21,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000231,2025-03-08,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000232,2025-09-14,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000233,2025-11-07,MAT-WHEEL,HCAR-PLANT-WH,Partial supplier delivery,28,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000234,2024-02-19,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000235,2024-05-23,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000236,2024-07-10,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000237,2024-07-12,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000238,2024-07-21,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000239,2024-08-06,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000240,2024-08-18,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000241,2024-11-16,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000242,2025-01-29,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000243,2025-05-18,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000244,2025-05-24,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000245,2025-09-03,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000246,2025-10-07,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000247,2025-10-15,MAT-HOOD,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000248,2024-05-10,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000249,2024-06-20,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000250,2024-09-06,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000251,2024-10-26,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000252,2024-11-11,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000253,2025-01-16,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000254,2025-03-15,MAT-BUMP,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000255,2025-05-10,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000256,2025-05-19,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000257,2025-06-28,MAT-BUMP,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000258,2025-07-12,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000259,2025-12-18,MAT-BUMP,HCAR-PLANT-WH,Partial supplier delivery,7,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000260,2024-08-17,MAT-STEER,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000261,2024-09-15,MAT-STEER,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000262,2024-11-15,MAT-STEER,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000263,2025-01-15,MAT-STEER,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000264,2025-04-20,MAT-STEER,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000265,2025-07-29,MAT-STEER,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000266,2025-08-27,MAT-STEER,HCAR-PLANT-WH,Partial supplier delivery,6,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000267,2024-04-30,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000268,2024-05-11,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000269,2024-05-28,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000270,2024-08-08,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000271,2024-11-29,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000272,2025-02-15,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000273,2025-05-25,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000274,2025-08-05,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000275,2025-09-23,MAT-HARNESS,HCAR-PLANT-WH,Partial supplier delivery,8,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000276,2024-03-06,MAT-LAMPS,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000277,2024-03-10,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000278,2024-04-11,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000279,2024-05-03,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000280,2024-08-26,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000281,2024-09-01,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000282,2024-10-13,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000283,2024-12-26,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000284,2025-04-01,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000285,2025-04-28,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000286,2025-05-12,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000287,2025-07-30,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000288,2025-09-24,MAT-LAMPS,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000289,2024-03-06,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000290,2024-06-21,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000291,2024-12-14,MAT-DRIVE,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000292,2025-02-01,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000293,2025-02-10,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000294,2025-03-26,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000295,2025-08-27,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000296,2025-12-05,MAT-DRIVE,HCAR-PLANT-WH,Partial supplier delivery,17,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000297,2024-06-03,MAT-FUEL,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000298,2024-08-28,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000299,2024-10-01,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000300,2024-12-07,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000301,2024-12-15,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000302,2025-02-10,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000303,2025-04-18,MAT-FUEL,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000304,2025-05-29,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000305,2025-07-05,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000306,2025-09-05,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000307,2025-12-20,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000308,2025-12-31,MAT-FUEL,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000309,2024-04-08,MAT-GLASS-S,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000310,2024-08-29,MAT-GLASS-S,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000311,2024-10-07,MAT-GLASS-S,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000312,2024-10-17,MAT-GLASS-S,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000313,2025-03-01,MAT-GLASS-S,HCAR-PLANT-WH,Partial supplier delivery,9,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000314,2024-05-27,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000315,2024-05-30,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000316,2024-11-10,MAT-PAINT,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000317,2024-12-10,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000318,2025-01-21,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000319,2025-02-03,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000320,2025-05-19,MAT-PAINT,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000321,2025-05-23,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000322,2025-08-24,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000323,2025-10-16,MAT-PAINT,HCAR-PLANT-WH,Partial supplier delivery,211,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000324,2025-01-14,MAT-ENG-SENS,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000325,2025-02-26,MAT-ENG-SENS,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000326,2025-03-29,MAT-ENG-SENS,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000327,2025-04-10,MAT-ENG-SENS,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000328,2025-09-05,MAT-ENG-SENS,HCAR-PLANT-WH,Partial supplier delivery,11,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000329,2024-04-01,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000330,2024-04-18,MAT-GLASS-F,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000331,2024-04-21,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000332,2024-06-16,MAT-GLASS-F,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000333,2024-06-29,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000334,2024-07-08,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000335,2025-04-28,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000336,2025-05-27,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000337,2025-06-21,MAT-GLASS-F,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000338,2025-10-23,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000339,2025-10-27,MAT-GLASS-F,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000340,2024-03-07,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000341,2024-05-08,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000342,2024-06-05,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000343,2025-06-08,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000344,2025-09-25,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000345,2025-12-24,MAT-BATT,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000346,2024-03-06,MAT-EXH,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000347,2024-04-05,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000348,2024-09-07,MAT-EXH,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000349,2024-10-27,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000350,2024-11-20,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000351,2025-01-16,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000352,2025-07-05,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000353,2025-09-02,MAT-EXH,HCAR-PLANT-WH,Partial supplier delivery,13,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000354,2024-02-16,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000355,2024-05-15,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000356,2024-07-06,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000357,2024-08-14,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000358,2025-06-01,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000359,2025-09-25,MAT-GLASS-R,HCAR-PLANT-WH,Partial supplier delivery,10,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000360,2024-04-22,MAT-FAST,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000361,2024-08-14,MAT-FAST,HCAR-PLANT-WH,Partial supplier delivery,12,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000362,2024-10-18,MAT-FAST,HCAR-PLANT-WH,Partial supplier delivery,12,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000363,2024-12-28,MAT-TRN-MOUNT,HCAR-PLANT-WH,Partial supplier delivery,14,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000364,2025-05-13,MAT-TRN-MOUNT,HCAR-PLANT-WH,Partial supplier delivery,14,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000365,2025-12-15,MAT-TRN-MOUNT,HCAR-PLANT-WH,Partial supplier delivery,14,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000366,2025-12-31,MAT-TRN-MOUNT,HCAR-PLANT-WH,Partial supplier delivery,14,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000367,2024-09-15,MAT-FLUID,HCAR-PLANT-WH,Partial supplier delivery,18,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000368,2025-01-01,MAT-FLUID,HCAR-PLANT-WH,Partial supplier delivery,18,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000369,2025-04-19,MAT-FLUID,HCAR-PLANT-WH,Partial supplier delivery,18,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000370,2025-05-31,MAT-FLUID,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000371,2024-05-24,MAT-ADH,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000372,2024-06-09,MAT-ADH,HCAR-PLANT-WH,Cycle-count variance / damage,3,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000373,2024-09-10,MAT-ADH,HCAR-PLANT-WH,Cycle-count variance / damage,1,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000374,2024-09-14,MAT-ADH,HCAR-PLANT-WH,Partial supplier delivery,103,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC
+EX-0000375,2025-01-04,MAT-ADH,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000376,2025-04-28,MAT-ADH,HCAR-PLANT-WH,Cycle-count variance / damage,2,Low,Adjustment posted to inventory balance,SYNTHETIC
+EX-0000377,2025-10-07,MAT-ADH,HCAR-PLANT-WH,Partial supplier delivery,103,Medium,Short quantity cancelled in synthetic scenario; replacement not automatically assumed,SYNTHETIC

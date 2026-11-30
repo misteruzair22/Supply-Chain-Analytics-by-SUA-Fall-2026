@@ -1,0 +1,19 @@
+test,status,observed,expected,severity
+Daily demand observation minimum,PASS,24854,">= 15,000",Critical
+Date coverage at least 24 months,PASS,"(Timestamp('2024-01-01 00:00:00'), Timestamp('2025-12-31 00:00:00'))",>= 730 days,Critical
+Unique daily SKU-location key,PASS,0,0 duplicates,Critical
+No negative demand,PASS,0,0 negative rows,Critical
+No negative closing stock,PASS,0,0 negative rows,Critical
+Stock-flow equation,PASS,0,0 mismatches,Critical
+Inventory position equation,PASS,0,0 mismatches,Critical
+Demand foreign keys,PASS,0,0 unmapped SKUs,Critical
+BOM material mapping,PASS,0,0 unmapped BOM materials,Critical
+PO material mapping,PASS,0,0 unmapped PO materials,Critical
+Positive unit costs,PASS,0,0 non-positive material costs,Critical
+BOM version consistency,PASS,{'1.0'},{1.0},Critical
+Supplier foreign keys,PASS,0,0 unmapped suppliers,Critical
+PR-to-PO source linkage,PASS,0,all PRs trace to PO,Critical
+RFQ material mapping,PASS,0,all RFQ materials map,Critical
+GRN-to-PO linkage,PASS,0,all GRNs trace to PO,Critical
+MRO equipment mapping,PASS,0,all MRO POs trace to equipment,Critical
+Backtest calibration/holdout split,PASS,"([365], [366])",365 / 366 days,Critical

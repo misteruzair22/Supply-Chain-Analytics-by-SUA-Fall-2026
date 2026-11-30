@@ -1,0 +1,6 @@
+claim,classification,source,reference,use
+Honda Atlas Cars (Pakistan) Limited is the selected PSX-listed company,REAL,Honda Atlas Annual Report 2026 supplied in project files,Company profile / corporate information section,Company identity and project fit
+"Honda Atlas reported FY2026 production of 26,430 vehicles and sales of 25,621 vehicles",REAL,Honda Atlas Annual Report 2026 supplied in project files,"Annual Report 2026, pp. 28–30 (as previously identified in project source notes)",Company-scale calibration only
+"Honda Atlas plant capacity is 50,000 vehicles annually after double shift",REAL,Honda Atlas Annual Report 2026 supplied in project files,"Annual Report 2026, p. 184 (as previously identified in project source notes)",Company-scale context only
+Honda City 1.2L is the selected product,REAL,Honda Atlas Annual Report 2026 and previous milestone product selection,Company product portfolio / selected project scope,Product identity
+"All component quantities, unit costs, supplier names, lead times, MOQs and policy parameters",ASSUMED/SYNTHETIC,Academic simulation assumptions register,assumptions_register.csv and approved BOM v1.0,Simulation only; not company facts

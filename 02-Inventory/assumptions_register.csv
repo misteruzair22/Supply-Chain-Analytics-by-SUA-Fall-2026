@@ -1,0 +1,15 @@
+assumption_id,topic,assumption,provenance_tag,rationale
+AS01,Dataset period,2024-01-01 to 2025-12-31; 731 calendar days,ASSUMED,Meets minimum 24-month history requirement
+AS02,Observation grain,One date x SKU x plant warehouse location,ASSUMED,33 BOM material SKUs + 1 finished vehicle SKU
+AS03,Dataset size,"24,854 daily SKU-location demand observations",DERIVED,Material records are not duplicated to pad the minimum
+AS04,Demand calibration,Weekly Honda City 1.2L synthetic demand from Milestone 1 allocated into daily demand,SYNTHETIC,"Demand is illustrative, not Honda Atlas sales"
+AS05,Component demand,"Daily production plan x BOM gross usage, including assumed scrap",DERIVED,Material demand linked to approved BOM v1.0
+AS06,Supplier records,12 fictional supplier archetypes and generated reliability/lead-time records,SYNTHETIC,No actual supplier relationship asserted
+AS07,Inventory values,BOM illustrative base unit costs,ASSUMED,Not company standard costs or purchase prices
+AS08,Policy parameters,"Ordering cost, holding rate, shortage cost, MOQ and service targets",ASSUMED,Ranges and rationale in policy table
+AS09,Lead times,BOM base lead times with stochastic variation and disruption events,SYNTHETIC,No actual supplier lead-time data
+AS10,Stockout treatment,Material shortages become backorders; finished vehicle shortages become lost sales,ASSUMED,No negative on-hand balances
+AS11,Returns and adjustments,Low-frequency synthetic return and inventory adjustment events,SYNTHETIC,Used for exception analysis
+AS12,Policy backtest,First 365 days used for calibration; final 366 days used for out-of-sample simulation,ASSUMED,No future demand used to tune policy
+AS13,Randomness,NumPy fixed seed 42,DERIVED,Reproducible synthetic generation
+AS14,Equipment and MRO,Generic equipment classes and MRO mapping from approved BOM stage,ASSUMED,No confidential plant asset register

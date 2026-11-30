@@ -1,0 +1,16 @@
+KPI,formula,grain,filters,exclusions,double_counting_or_limitation
+Average daily demand,SUM(gross_demand) / COUNT(calendar days),SKU x location x day,Selected SKU/material and period,Exclude missing dates only; retain zero-demand days,Do not average SKU averages without weighting
+Daily demand standard deviation,STDEV.S(gross_demand),SKU x location x day,Same SKU/location/period,Retain zero-demand days,Sample SD; intermittent demand may not be normal
+Lead-time mean,AVERAGE(actual_lead_time_days),PO line,Material and supplier,Exclude open POs from completed lead-time statistic,Do not average supplier averages without weighting
+Lead-time standard deviation,STDEV.S(actual_lead_time_days),PO line,Material and supplier,Completed receipts only,Small samples make SD unstable
+Safety stock (variable demand and lead time),Z * SQRT(L*sigma_d^2 + dbar^2*sigma_L^2),SKU x location policy,Service target and policy assumptions,Assumes independent demand and lead time,Correlation invalidates simple formula
+Reorder point,dbar*L + safety stock,SKU x location policy,Working/calendar-day basis declared,"Use inventory position, not on-hand alone",Do not confuse ROP with order quantity
+EOQ,SQRT(2*D*S/H),SKU x location annual policy,"Annual demand, order cost, annual holding cost","Respect MOQ, pack multiple and capacity",Classical EOQ ignores quantity discounts and variable demand
+Inventory position,On hand + on order - backorders,SKU x location x day,End-of-day snapshot,"Use open order balance, not gross PO ordered quantity",Avoid double counting receipts already closed
+Fill rate,SUM(fulfilled demand)/SUM(gross demand),SKU x location x period,Demand and fulfilled quantities,Do not use average of daily percentages,Separate line fill from order fill
+Stockout days,COUNT(stockout_flag=1),SKU x location x day,Selected period,Count days once per SKU-location,Do not sum across duplicated joins
+Inventory turns proxy,Annualized issues / average inventory,SKU x location x period,Value or unit basis consistent,Use issues not gross demand,Do not mix unit and value turns
+Days of supply,Average on-hand / average daily demand,SKU x location x period,Same unit and period,Exclude zero-demand SKUs or report N/A,Do not use closing stock only
+Working capital proxy,SUM(closing stock * unit value),Date x SKU x location,Selected snapshot date,One row per SKU-location at date,Avoid summing repeated PO line value after one-to-many joins
+ABC class,Cumulative annual usage value thresholds,SKU,Annual consumption value,One value per SKU,Recompute from underlying rows
+XYZ class,Coefficient of variation of daily demand,SKU,Daily demand including zeros,At least 12 months where possible,Intermittent demand can inflate CV

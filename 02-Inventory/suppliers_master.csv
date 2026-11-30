@@ -1,0 +1,13 @@
+supplier_id,supplier_name,supplier_category_id,supplier_type,country_or_region,reliability_pct,provenance_tag,source_or_assumption
+SUP-001,Local Metal Components Supplier,SUP-CAT-LOCAL-METAL,Synthetic supplier archetype,Pakistan,0.877,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-002,Powertrain Components Supplier,SUP-CAT-LOCAL-PLASTIC,Synthetic supplier archetype,Japan,0.886,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-003,Electrical Systems Supplier,SUP-CAT-LOCAL-RUBBER,Synthetic supplier archetype,Thailand,0.941,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-004,Automotive Glass Supplier,SUP-CAT-POWERTRAIN,Synthetic supplier archetype,China,0.957,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-005,Tyre and Wheel Supplier,SUP-CAT-ELECTRONICS,Synthetic supplier archetype,Pakistan,0.976,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-006,Interior Trim Supplier,SUP-CAT-GLASS,Synthetic supplier archetype,Pakistan,0.895,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-007,Paint and Chemical Supplier,SUP-CAT-CHEMICAL,Synthetic supplier archetype,Pakistan,0.874,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-008,Rubber Components Supplier,SUP-CAT-MRO,Synthetic supplier archetype,Japan,0.984,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-009,Precision Parts Supplier,SUP-CAT-LOCAL-METAL,Synthetic supplier archetype,Thailand,0.88,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-010,Automotive Plastics Supplier,SUP-CAT-LOCAL-PLASTIC,Synthetic supplier archetype,China,0.886,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-011,MRO and Tooling Supplier,SUP-CAT-LOCAL-RUBBER,Synthetic supplier archetype,Pakistan,0.898,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier
+SUP-012,Imported CKD Components Supplier,SUP-CAT-POWERTRAIN,Synthetic supplier archetype,Pakistan,0.929,SYNTHETIC,Fictional supplier archetype for academic simulation; not an actual Honda Atlas supplier

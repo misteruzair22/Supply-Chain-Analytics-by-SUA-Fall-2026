@@ -1,0 +1,8 @@
+equipment_id,mro_material_id,mro_item,provenance_tag,source_or_assumption,unit_cost_PKR,unit_uom,criticality
+EQ-01,MRO-WELD-TIP,Welding tips/electrodes,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,41801.0,each,Medium/High
+EQ-02,MRO-PAINT-FILTER,Paint booth filters,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,30434.0,each,Medium/High
+EQ-03,MRO-TORQUE-CAL,Torque tool calibration kit,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,30470.0,each,Medium/High
+EQ-04,MRO-BEARING,Conveyor bearings and rollers,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,5380.0,each,Medium/High
+EQ-05,MRO-SOCKET,Torque sockets and tool inserts,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,24210.0,each,Medium/High
+EQ-06,MRO-DIAG-CABLE,Diagnostic cables and probes,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,14122.0,each,Medium/High
+EQ-07,MRO-AIR-FILTER,Compressed-air filters and seals,ASSUMED/SYNTHETIC,Illustrative equipment-to-MRO relationship; not confirmed company asset data,17926.0,each,Medium/High

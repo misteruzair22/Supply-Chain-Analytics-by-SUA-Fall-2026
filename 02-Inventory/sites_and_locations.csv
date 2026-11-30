@@ -1,0 +1,2 @@
+location_id,plant,warehouse,region,bin,storage_type,capacity_units,capacity_basis,provenance_tag,source_or_assumption
+HCAR-PLANT-WH,Honda Atlas Cars (Pakistan) Limited - assumed model site,Central Material Store / Plant Warehouse,"Lahore, Punjab, Pakistan",SIMULATED-BIN-01,Raw material / component storage,250000,Mixed units; illustrative planning limit,ASSUMED,Plant context based on public company reporting; warehouse/bin/capacity are model assumptions

@@ -1,0 +1,22 @@
+field,definition,unit_or_type,provenance,purpose
+date,Date of observation,Calendar date,Synthetic,Daily time key
+sku,Finished product or material identifier,Text,Assumed/Synthetic,Product/material grain
+location_id,Plant warehouse location key,Text,Assumed,Inventory location
+gross_demand,Unconstrained demand / material requirement,Units per day,Synthetic/Derived,Demand before stock constraint
+fulfilled_demand,Quantity issued/sold,Units per day,Synthetic/Derived,Service numerator
+lost_sales,Unfulfilled finished-good demand,Vehicles per day,Synthetic,Demand not served
+backordered_qty,Unfulfilled component requirement,Units per day,Synthetic/Derived,Material shortage backlog
+returns,Customer returns,Units per day,Synthetic,Reverse flow
+opening_stock,Opening on-hand quantity,Units,Derived,Stock-flow reconciliation
+receipts,Received quantity,Units,Synthetic/Derived,PO receipts or production output
+issues,Inventory issues,Units,Derived,Physical withdrawals
+adjustments,Cycle-count/damage adjustment,Units,Synthetic,Stock correction
+closing_stock,Closing on-hand quantity,Units,Derived,Opening + receipts - issues + adjustments
+inventory_position,On hand + on order - backorders,Units,Derived,Replenishment trigger position
+on_order,Open purchase order quantity,Units,Derived,Pipeline inventory
+stockout_flag,1 when demand not fully fulfilled,0/1,Derived,Exception flag
+unit_value_PKR,Illustrative standard value per unit,PKR/unit,Assumed,Working capital valuation
+current_ROP_units,Synthetic baseline reorder trigger,Units,Assumed/Derived,Baseline policy
+recommended_ROP_units,Improved service-level reorder trigger,Units,Derived,Recommended policy
+ABC_Class,Annual usage-value class,A/B/C,Derived,Value segmentation
+XYZ_Class,Demand variability class,X/Y/Z,Derived,Demand predictability segmentation

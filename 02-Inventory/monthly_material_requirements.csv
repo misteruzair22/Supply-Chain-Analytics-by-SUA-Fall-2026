@@ -1,0 +1,793 @@
+material_id,material_name,quantity_per_parent,gross_usage,component_uom,criticality,sourcing_type,lead_time_days,MOQ,month,planned_vehicle_output,_key,net_material_requirement,gross_material_requirement,illustrative_unit_cost_PKR,gross_requirement_value_PKR,provenance_tag
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-01,284,1,284,285.41999999999996,330000,94188599.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-02,289,1,289,290.445,330000,95846850.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-03,314,1,314,315.57,330000,104138100.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-04,373,1,373,374.86499999999995,330000,123705449.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-05,318,1,318,319.59,330000,105464699.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-06,314,1,314,315.57,330000,104138100.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-07,335,1,335,336.67499999999995,330000,111102749.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-08,366,1,366,367.83,330000,121383900.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-09,359,1,359,360.79499999999996,330000,119062349.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-10,353,1,353,354.765,330000,117072450.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-11,325,1,325,326.62499999999994,330000,107786249.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-12,303,1,303,304.515,330000,100489950.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-01,270,1,270,271.34999999999997,330000,89545499.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-02,244,1,244,245.21999999999997,330000,80922599.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-03,296,1,296,297.47999999999996,330000,98168399.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-04,344,1,344,345.71999999999997,330000,114087599.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-05,290,1,290,291.45,330000,96178500.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-06,296,1,296,297.47999999999996,330000,98168399.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-07,299,1,299,300.49499999999995,330000,99163349.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-08,321,1,321,322.60499999999996,330000,106459649.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-09,327,1,327,328.635,330000,108449550.0,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-10,355,1,355,356.775,330000,117735749.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-11,321,1,321,322.60499999999996,330000,106459649.99999999,DERIVED/SYNTHETIC
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-12,306,1,306,307.53,330000,101484899.99999999,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-01,284,1,284,285.41999999999996,98000,27971159.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-02,289,1,289,290.445,98000,28463610.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-03,314,1,314,315.57,98000,30925860.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-04,373,1,373,374.86499999999995,98000,36736769.99999999,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-05,318,1,318,319.59,98000,31319819.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-06,314,1,314,315.57,98000,30925860.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-07,335,1,335,336.67499999999995,98000,32994149.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-08,366,1,366,367.83,98000,36047340.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-09,359,1,359,360.79499999999996,98000,35357909.99999999,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-10,353,1,353,354.765,98000,34766970.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-11,325,1,325,326.62499999999994,98000,32009249.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2024-12,303,1,303,304.515,98000,29842470.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-01,270,1,270,271.34999999999997,98000,26592299.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-02,244,1,244,245.21999999999997,98000,24031559.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-03,296,1,296,297.47999999999996,98000,29153039.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-04,344,1,344,345.71999999999997,98000,33880560.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-05,290,1,290,291.45,98000,28562100.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-06,296,1,296,297.47999999999996,98000,29153039.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-07,299,1,299,300.49499999999995,98000,29448509.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-08,321,1,321,322.60499999999996,98000,31615289.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-09,327,1,327,328.635,98000,32206230.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-10,355,1,355,356.775,98000,34963950.0,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-11,321,1,321,322.60499999999996,98000,31615289.999999996,DERIVED/SYNTHETIC
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,1,1.005,each,High,Imported/local mixed,60,1,2025-12,306,1,306,307.53,98000,30137939.999999996,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-01,284,1,284,286.8684,48000,13769683.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-02,289,1,289,291.9189,48000,14012107.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-03,314,1,314,317.1714,48000,15224227.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-04,373,1,373,376.7673,48000,18084830.4,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-05,318,1,318,321.2118,48000,15418166.399999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-06,314,1,314,317.1714,48000,15224227.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-07,335,1,335,338.3835,48000,16242408.000000002,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-08,366,1,366,369.6966,48000,17745436.8,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-09,359,1,359,362.6259,48000,17406043.2,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-10,353,1,353,356.5653,48000,17115134.4,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-11,325,1,325,328.2825,48000,15757560.000000002,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2024-12,303,1,303,306.0603,48000,14690894.399999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-01,270,1,270,272.727,48000,13090895.999999998,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-02,244,1,244,246.4644,48000,11830291.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-03,296,1,296,298.9896,48000,14351500.799999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-04,344,1,344,347.4744,48000,16678771.2,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-05,290,1,290,292.929,48000,14060591.999999998,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-06,296,1,296,298.9896,48000,14351500.799999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-07,299,1,299,302.0199,48000,14496955.200000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-08,321,1,321,324.2421,48000,15563620.799999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-09,327,1,327,330.3027,48000,15854529.600000001,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-10,355,1,355,358.5855,48000,17212104.0,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-11,321,1,321,324.2421,48000,15563620.799999999,DERIVED/SYNTHETIC
+MAT-FUEL,Fuel injection and pump set,1,1.0101,set,High,Imported/local mixed,60,1,2025-12,306,1,306,309.0906,48000,14836348.799999999,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-01,284,1,284,286.8684,32000,9179788.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-02,289,1,289,291.9189,32000,9341404.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-03,314,1,314,317.1714,32000,10149484.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-04,373,1,373,376.7673,32000,12056553.6,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-05,318,1,318,321.2118,32000,10278777.6,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-06,314,1,314,317.1714,32000,10149484.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-07,335,1,335,338.3835,32000,10828272.0,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-08,366,1,366,369.6966,32000,11830291.2,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-09,359,1,359,362.6259,32000,11604028.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-10,353,1,353,356.5653,32000,11410089.6,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-11,325,1,325,328.2825,32000,10505040.0,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2024-12,303,1,303,306.0603,32000,9793929.6,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-01,270,1,270,272.727,32000,8727264.0,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-02,244,1,244,246.4644,32000,7886860.800000001,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-03,296,1,296,298.9896,32000,9567667.2,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-04,344,1,344,347.4744,32000,11119180.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-05,290,1,290,292.929,32000,9373728.0,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-06,296,1,296,298.9896,32000,9567667.2,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-07,299,1,299,302.0199,32000,9664636.8,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-08,321,1,321,324.2421,32000,10375747.2,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-09,327,1,327,330.3027,32000,10569686.4,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-10,355,1,355,358.5855,32000,11474736.0,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-11,321,1,321,324.2421,32000,10375747.2,DERIVED/SYNTHETIC
+MAT-ENG-SENS,Engine sensors and control subcomponents,1,1.0101,set,Critical,Imported,90,1,2025-12,306,1,306,309.0906,32000,9890899.2,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-01,284,1,284,286.8684,29000,8319183.600000001,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-02,289,1,289,291.9189,29000,8465648.1,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-03,314,1,314,317.1714,29000,9197970.6,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-04,373,1,373,376.7673,29000,10926251.7,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-05,318,1,318,321.2118,29000,9315142.2,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-06,314,1,314,317.1714,29000,9197970.6,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-07,335,1,335,338.3835,29000,9813121.5,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-08,366,1,366,369.6966,29000,10721201.4,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-09,359,1,359,362.6259,29000,10516151.1,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-10,353,1,353,356.5653,29000,10340393.7,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-11,325,1,325,328.2825,29000,9520192.5,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2024-12,303,1,303,306.0603,29000,8875748.7,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-01,270,1,270,272.727,29000,7909082.999999999,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-02,244,1,244,246.4644,29000,7147467.600000001,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-03,296,1,296,298.9896,29000,8670698.4,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-04,344,1,344,347.4744,29000,10076757.6,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-05,290,1,290,292.929,29000,8494941.0,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-06,296,1,296,298.9896,29000,8670698.4,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-07,299,1,299,302.0199,29000,8758577.1,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-08,321,1,321,324.2421,29000,9403020.9,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-09,327,1,327,330.3027,29000,9578778.3,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-10,355,1,355,358.5855,29000,10398979.5,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-11,321,1,321,324.2421,29000,9403020.9,DERIVED/SYNTHETIC
+MAT-EXH,Exhaust system assembly,1,1.0101,set,Medium,Local assumed,30,1,2025-12,306,1,306,309.0906,29000,8963627.4,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-01,284,1,284,285.41999999999996,390000,111313799.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-02,289,1,289,290.445,390000,113273550.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-03,314,1,314,315.57,390000,123072300.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-04,373,1,373,374.86499999999995,390000,146197349.99999997,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-05,318,1,318,319.59,390000,124640099.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-06,314,1,314,315.57,390000,123072300.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-07,335,1,335,336.67499999999995,390000,131303249.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-08,366,1,366,367.83,390000,143453700.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-09,359,1,359,360.79499999999996,390000,140710049.99999997,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-10,353,1,353,354.765,390000,138358350.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-11,325,1,325,326.62499999999994,390000,127383749.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2024-12,303,1,303,304.515,390000,118760850.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-01,270,1,270,271.34999999999997,390000,105826499.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-02,244,1,244,245.21999999999997,390000,95635799.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-03,296,1,296,297.47999999999996,390000,116017199.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-04,344,1,344,345.71999999999997,390000,134830800.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-05,290,1,290,291.45,390000,113665500.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-06,296,1,296,297.47999999999996,390000,116017199.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-07,299,1,299,300.49499999999995,390000,117193049.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-08,321,1,321,322.60499999999996,390000,125815949.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-09,327,1,327,328.635,390000,128167650.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-10,355,1,355,356.775,390000,139142250.0,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-11,321,1,321,322.60499999999996,390000,125815949.99999999,DERIVED/SYNTHETIC
+MAT-CVT,CVT transmission assembly,1,1.005,each,Critical,Imported/local mixed,90,1,2025-12,306,1,306,307.53,390000,119936699.99999999,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-01,284,1,568,573.7368,26000,14917156.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-02,289,1,578,583.8378,26000,15179782.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-03,314,1,628,634.3428,26000,16492912.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-04,373,1,746,753.5346,26000,19591899.599999998,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-05,318,1,636,642.4236,26000,16703013.6,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-06,314,1,628,634.3428,26000,16492912.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-07,335,1,670,676.767,26000,17595942.0,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-08,366,1,732,739.3932,26000,19224223.2,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-09,359,1,718,725.2518,26000,18856546.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-10,353,1,706,713.1306,26000,18541395.599999998,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-11,325,1,650,656.565,26000,17070690.0,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2024-12,303,1,606,612.1206,26000,15915135.6,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-01,270,1,540,545.454,26000,14181803.999999998,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-02,244,1,488,492.9288,26000,12816148.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-03,296,1,592,597.9792,26000,15547459.2,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-04,344,1,688,694.9488,26000,18068668.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-05,290,1,580,585.858,26000,15232307.999999998,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-06,296,1,592,597.9792,26000,15547459.2,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-07,299,1,598,604.0398,26000,15705034.8,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-08,321,1,642,648.4842,26000,16860589.2,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-09,327,1,654,660.6054,26000,17175740.400000002,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-10,355,1,710,717.171,26000,18646446.0,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-11,321,1,642,648.4842,26000,16860589.2,DERIVED/SYNTHETIC
+MAT-DRIVE,Drive shafts / half-shafts,2,2.0202,each,High,Local/imported assumed,45,2,2025-12,306,1,612,618.1812,26000,16072711.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-01,284,1,284,286.8684,18000,5163631.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-02,289,1,289,291.9189,18000,5254540.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-03,314,1,314,317.1714,18000,5709085.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-04,373,1,373,376.7673,18000,6781811.399999999,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-05,318,1,318,321.2118,18000,5781812.399999999,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-06,314,1,314,317.1714,18000,5709085.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-07,335,1,335,338.3835,18000,6090903.000000001,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-08,366,1,366,369.6966,18000,6654538.8,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-09,359,1,359,362.6259,18000,6527266.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-10,353,1,353,356.5653,18000,6418175.399999999,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-11,325,1,325,328.2825,18000,5909085.000000001,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2024-12,303,1,303,306.0603,18000,5509085.399999999,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-01,270,1,270,272.727,18000,4909086.0,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-02,244,1,244,246.4644,18000,4436359.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-03,296,1,296,298.9896,18000,5381812.8,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-04,344,1,344,347.4744,18000,6254539.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-05,290,1,290,292.929,18000,5272721.999999999,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-06,296,1,296,298.9896,18000,5381812.8,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-07,299,1,299,302.0199,18000,5436358.2,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-08,321,1,321,324.2421,18000,5836357.8,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-09,327,1,327,330.3027,18000,5945448.600000001,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-10,355,1,355,358.5855,18000,6454539.0,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-11,321,1,321,324.2421,18000,5836357.8,DERIVED/SYNTHETIC
+MAT-TRN-MOUNT,Transmission and engine mounting set,1,1.0101,set,Medium,Local assumed,30,1,2025-12,306,1,306,309.0906,18000,5563630.8,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-01,284,1,284,288.31680000000006,360000,103794048.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-02,289,1,289,293.3928,360000,105621408.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-03,314,1,314,318.7728,360000,114758208.0,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-04,373,1,373,378.66960000000006,360000,136321056.00000003,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-05,318,1,318,322.83360000000005,360000,116220096.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-06,314,1,314,318.7728,360000,114758208.0,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-07,335,1,335,340.09200000000004,360000,122433120.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-08,366,1,366,371.56320000000005,360000,133762752.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-09,359,1,359,364.45680000000004,360000,131204448.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-10,353,1,353,358.36560000000003,360000,129011616.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-11,325,1,325,329.94000000000005,360000,118778400.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2024-12,303,1,303,307.60560000000004,360000,110738016.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-01,270,1,270,274.10400000000004,360000,98677440.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-02,244,1,244,247.70880000000002,360000,89175168.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-03,296,1,296,300.49920000000003,360000,108179712.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-04,344,1,344,349.22880000000004,360000,125722368.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-05,290,1,290,294.408,360000,105986880.0,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-06,296,1,296,300.49920000000003,360000,108179712.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-07,299,1,299,303.5448,360000,109276128.0,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-08,321,1,321,325.8792,360000,117316512.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-09,327,1,327,331.97040000000004,360000,119509344.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-10,355,1,355,360.396,360000,129742560.0,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-11,321,1,321,325.8792,360000,117316512.00000001,DERIVED/SYNTHETIC
+MAT-BODY,Body shell / welded body structure,1,1.0152,each,Critical,Local/imported mixed,45,1,2025-12,306,1,306,310.6512,360000,111834432.0,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-01,284,1,1136,1153.2956000000001,27000,31138981.200000003,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-02,289,1,1156,1173.6001,27000,31687202.700000003,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-03,314,1,1256,1275.1226000000001,27000,34428310.2,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-04,373,1,1492,1514.7157,27000,40897323.9,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-05,318,1,1272,1291.3662000000002,27000,34866887.400000006,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-06,314,1,1256,1275.1226000000001,27000,34428310.2,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-07,335,1,1340,1360.4015000000002,27000,36730840.50000001,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-08,366,1,1464,1486.2894000000001,27000,40129813.800000004,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-09,359,1,1436,1457.8631,27000,39362303.7,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-10,353,1,1412,1433.4977000000001,27000,38704437.900000006,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-11,325,1,1300,1319.7925,27000,35634397.5,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2024-12,303,1,1212,1230.4527,27000,33222222.900000002,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-01,270,1,1080,1096.443,27000,29603961.0,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-02,244,1,976,990.8596,27000,26753209.2,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-03,296,1,1184,1202.0264,27000,32454712.8,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-04,344,1,1376,1396.9496000000001,27000,37717639.2,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-05,290,1,1160,1177.661,27000,31796847.0,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-06,296,1,1184,1202.0264,27000,32454712.8,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-07,299,1,1196,1214.2091,27000,32783645.7,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-08,321,1,1284,1303.5489,27000,35195820.3,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-09,327,1,1308,1327.9143000000001,27000,35853686.1,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-10,355,1,1420,1441.6195,27000,38923726.5,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-11,321,1,1284,1303.5489,27000,35195820.3,DERIVED/SYNTHETIC
+MAT-DOOR,Door outer/inner panel set,4,4.0609,each,High,Local assumed,30,4,2025-12,306,1,1224,1242.6354000000001,27000,33551155.800000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-01,284,1,284,288.31680000000006,78000,22488710.400000006,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-02,289,1,289,293.3928,78000,22884638.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-03,314,1,314,318.7728,78000,24864278.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-04,373,1,373,378.66960000000006,78000,29536228.800000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-05,318,1,318,322.83360000000005,78000,25181020.800000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-06,314,1,314,318.7728,78000,24864278.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-07,335,1,335,340.09200000000004,78000,26527176.000000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-08,366,1,366,371.56320000000005,78000,28981929.600000005,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-09,359,1,359,364.45680000000004,78000,28427630.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-10,353,1,353,358.36560000000003,78000,27952516.8,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-11,325,1,325,329.94000000000005,78000,25735320.000000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2024-12,303,1,303,307.60560000000004,78000,23993236.800000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-01,270,1,270,274.10400000000004,78000,21380112.000000004,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-02,244,1,244,247.70880000000002,78000,19321286.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-03,296,1,296,300.49920000000003,78000,23438937.6,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-04,344,1,344,349.22880000000004,78000,27239846.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-05,290,1,290,294.408,78000,22963824.0,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-06,296,1,296,300.49920000000003,78000,23438937.6,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-07,299,1,299,303.5448,78000,23676494.400000002,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-08,321,1,321,325.8792,78000,25418577.6,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-09,327,1,327,331.97040000000004,78000,25893691.200000003,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-10,355,1,355,360.396,78000,28110888.0,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-11,321,1,321,325.8792,78000,25418577.6,DERIVED/SYNTHETIC
+MAT-HOOD,Bonnet and boot lid set,1,1.0152,set,Medium,Local assumed,30,1,2025-12,306,1,306,310.6512,78000,24230793.6,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-01,284,1,284,286.8684,85000,24383814.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-02,289,1,289,291.9189,85000,24813106.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-03,314,1,314,317.1714,85000,26959569.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-04,373,1,373,376.7673,85000,32025220.499999996,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-05,318,1,318,321.2118,85000,27303003.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-06,314,1,314,317.1714,85000,26959569.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-07,335,1,335,338.3835,85000,28762597.500000004,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-08,366,1,366,369.6966,85000,31424211.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-09,359,1,359,362.6259,85000,30823201.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-10,353,1,353,356.5653,85000,30308050.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-11,325,1,325,328.2825,85000,27904012.500000004,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2024-12,303,1,303,306.0603,85000,26015125.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-01,270,1,270,272.727,85000,23181794.999999996,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-02,244,1,244,246.4644,85000,20949474.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-03,296,1,296,298.9896,85000,25414116.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-04,344,1,344,347.4744,85000,29535324.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-05,290,1,290,292.929,85000,24898964.999999996,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-06,296,1,296,298.9896,85000,25414116.0,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-07,299,1,299,302.0199,85000,25671691.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-08,321,1,321,324.2421,85000,27560578.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-09,327,1,327,330.3027,85000,28075729.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-10,355,1,355,358.5855,85000,30479767.500000004,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-11,321,1,321,324.2421,85000,27560578.5,DERIVED/SYNTHETIC
+MAT-SUBFRAME,Front/rear subframe and cross-member set,1,1.0101,set,High,Local/imported mixed,45,1,2025-12,306,1,306,309.0906,85000,26272701.0,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-01,284,1,284,286.8684,118000,33850471.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-02,289,1,289,291.9189,118000,34446430.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-03,314,1,314,317.1714,118000,37426225.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-04,373,1,373,376.7673,118000,44458541.4,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-05,318,1,318,321.2118,118000,37902992.4,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-06,314,1,314,317.1714,118000,37426225.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-07,335,1,335,338.3835,118000,39929253.0,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-08,366,1,366,369.6966,118000,43624198.8,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-09,359,1,359,362.6259,118000,42789856.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-10,353,1,353,356.5653,118000,42074705.4,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-11,325,1,325,328.2825,118000,38737335.0,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2024-12,303,1,303,306.0603,118000,36115115.4,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-01,270,1,270,272.727,118000,32181785.999999996,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-02,244,1,244,246.4644,118000,29082799.200000003,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-03,296,1,296,298.9896,118000,35280772.8,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-04,344,1,344,347.4744,118000,41001979.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-05,290,1,290,292.929,118000,34565622.0,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-06,296,1,296,298.9896,118000,35280772.8,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-07,299,1,299,302.0199,118000,35638348.2,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-08,321,1,321,324.2421,118000,38260567.8,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-09,327,1,327,330.3027,118000,38975718.6,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-10,355,1,355,358.5855,118000,42313089.0,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-11,321,1,321,324.2421,118000,38260567.8,DERIVED/SYNTHETIC
+MAT-SUSP,Suspension and shock absorber set,1,1.0101,set,High,Local/imported mixed,45,1,2025-12,306,1,306,309.0906,118000,36472690.8,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-01,284,1,284,285.41999999999996,72000,20550239.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-02,289,1,289,290.445,72000,20912040.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-03,314,1,314,315.57,72000,22721040.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-04,373,1,373,374.86499999999995,72000,26990279.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-05,318,1,318,319.59,72000,23010480.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-06,314,1,314,315.57,72000,22721040.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-07,335,1,335,336.67499999999995,72000,24240599.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-08,366,1,366,367.83,72000,26483760.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-09,359,1,359,360.79499999999996,72000,25977239.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-10,353,1,353,354.765,72000,25543080.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-11,325,1,325,326.62499999999994,72000,23516999.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2024-12,303,1,303,304.515,72000,21925080.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-01,270,1,270,271.34999999999997,72000,19537199.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-02,244,1,244,245.21999999999997,72000,17655839.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-03,296,1,296,297.47999999999996,72000,21418559.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-04,344,1,344,345.71999999999997,72000,24891839.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-05,290,1,290,291.45,72000,20984400.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-06,296,1,296,297.47999999999996,72000,21418559.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-07,299,1,299,300.49499999999995,72000,21635639.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-08,321,1,321,322.60499999999996,72000,23227559.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-09,327,1,327,328.635,72000,23661720.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-10,355,1,355,356.775,72000,25687800.0,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-11,321,1,321,322.60499999999996,72000,23227559.999999996,DERIVED/SYNTHETIC
+MAT-STEER,Electric power steering assembly,1,1.005,each,Critical,Imported/local mixed,75,1,2025-12,306,1,306,307.53,72000,22142159.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-01,284,1,284,285.41999999999996,112000,31967039.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-02,289,1,289,290.445,112000,32529840.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-03,314,1,314,315.57,112000,35343840.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-04,373,1,373,374.86499999999995,112000,41984879.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-05,318,1,318,319.59,112000,35794080.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-06,314,1,314,315.57,112000,35343840.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-07,335,1,335,336.67499999999995,112000,37707599.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-08,366,1,366,367.83,112000,41196960.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-09,359,1,359,360.79499999999996,112000,40409039.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-10,353,1,353,354.765,112000,39733680.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-11,325,1,325,326.62499999999994,112000,36581999.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2024-12,303,1,303,304.515,112000,34105680.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-01,270,1,270,271.34999999999997,112000,30391199.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-02,244,1,244,245.21999999999997,112000,27464639.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-03,296,1,296,297.47999999999996,112000,33317759.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-04,344,1,344,345.71999999999997,112000,38720640.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-05,290,1,290,291.45,112000,32642400.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-06,296,1,296,297.47999999999996,112000,33317759.999999996,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-07,299,1,299,300.49499999999995,112000,33655439.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-08,321,1,321,322.60499999999996,112000,36131759.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-09,327,1,327,328.635,112000,36807120.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-10,355,1,355,356.775,112000,39958800.0,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-11,321,1,321,322.60499999999996,112000,36131759.99999999,DERIVED/SYNTHETIC
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",1,1.005,set,Critical,Local/imported mixed,60,1,2025-12,306,1,306,307.53,112000,34443360.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-01,284,1,284,286.8684,30000,8606052.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-02,289,1,289,291.9189,30000,8757567.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-03,314,1,314,317.1714,30000,9515142.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-04,373,1,373,376.7673,30000,11303019.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-05,318,1,318,321.2118,30000,9636354.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-06,314,1,314,317.1714,30000,9515142.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-07,335,1,335,338.3835,30000,10151505.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-08,366,1,366,369.6966,30000,11090898.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-09,359,1,359,362.6259,30000,10878777.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-10,353,1,353,356.5653,30000,10696959.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-11,325,1,325,328.2825,30000,9848475.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2024-12,303,1,303,306.0603,30000,9181809.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-01,270,1,270,272.727,30000,8181809.999999999,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-02,244,1,244,246.4644,30000,7393932.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-03,296,1,296,298.9896,30000,8969688.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-04,344,1,344,347.4744,30000,10424232.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-05,290,1,290,292.929,30000,8787870.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-06,296,1,296,298.9896,30000,8969688.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-07,299,1,299,302.0199,30000,9060597.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-08,321,1,321,324.2421,30000,9727263.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-09,327,1,327,330.3027,30000,9909081.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-10,355,1,355,358.5855,30000,10757565.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-11,321,1,321,324.2421,30000,9727263.0,DERIVED/SYNTHETIC
+MAT-BATT,12V battery,1,1.0101,each,High,Local assumed,21,1,2025-12,306,1,306,309.0906,30000,9272718.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-01,284,1,284,285.41999999999996,96000,27400319.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-02,289,1,289,290.445,96000,27882720.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-03,314,1,314,315.57,96000,30294720.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-04,373,1,373,374.86499999999995,96000,35987039.99999999,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-05,318,1,318,319.59,96000,30680639.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-06,314,1,314,315.57,96000,30294720.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-07,335,1,335,336.67499999999995,96000,32320799.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-08,366,1,366,367.83,96000,35311680.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-09,359,1,359,360.79499999999996,96000,34636319.99999999,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-10,353,1,353,354.765,96000,34057440.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-11,325,1,325,326.62499999999994,96000,31355999.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2024-12,303,1,303,304.515,96000,29233440.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-01,270,1,270,271.34999999999997,96000,26049599.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-02,244,1,244,245.21999999999997,96000,23541119.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-03,296,1,296,297.47999999999996,96000,28558079.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-04,344,1,344,345.71999999999997,96000,33189119.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-05,290,1,290,291.45,96000,27979200.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-06,296,1,296,297.47999999999996,96000,28558079.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-07,299,1,299,300.49499999999995,96000,28847519.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-08,321,1,321,322.60499999999996,96000,30970079.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-09,327,1,327,328.635,96000,31548960.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-10,355,1,355,356.775,96000,34250400.0,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-11,321,1,321,322.60499999999996,96000,30970079.999999996,DERIVED/SYNTHETIC
+MAT-ECU,Electronic control modules / ECU set,1,1.005,set,Critical,Imported,90,1,2025-12,306,1,306,307.53,96000,29522879.999999996,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-01,284,1,284,286.8684,68000,19507051.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-02,289,1,289,291.9189,68000,19850485.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-03,314,1,314,317.1714,68000,21567655.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-04,373,1,373,376.7673,68000,25620176.4,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-05,318,1,318,321.2118,68000,21842402.4,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-06,314,1,314,317.1714,68000,21567655.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-07,335,1,335,338.3835,68000,23010078.0,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-08,366,1,366,369.6966,68000,25139368.8,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-09,359,1,359,362.6259,68000,24658561.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-10,353,1,353,356.5653,68000,24246440.4,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-11,325,1,325,328.2825,68000,22323210.0,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2024-12,303,1,303,306.0603,68000,20812100.4,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-01,270,1,270,272.727,68000,18545436.0,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-02,244,1,244,246.4644,68000,16759579.200000001,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-03,296,1,296,298.9896,68000,20331292.8,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-04,344,1,344,347.4744,68000,23628259.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-05,290,1,290,292.929,68000,19919172.0,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-06,296,1,296,298.9896,68000,20331292.8,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-07,299,1,299,302.0199,68000,20537353.2,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-08,321,1,321,324.2421,68000,22048462.8,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-09,327,1,327,330.3027,68000,22460583.6,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-10,355,1,355,358.5855,68000,24383814.0,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-11,321,1,321,324.2421,68000,22048462.8,DERIVED/SYNTHETIC
+MAT-HARNESS,Vehicle wiring harness set,1,1.0101,set,Critical,Local/imported mixed,60,1,2025-12,306,1,306,309.0906,68000,21018160.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-01,284,1,284,286.8684,62000,17785840.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-02,289,1,289,291.9189,62000,18098971.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-03,314,1,314,317.1714,62000,19664626.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-04,373,1,373,376.7673,62000,23359572.599999998,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-05,318,1,318,321.2118,62000,19915131.599999998,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-06,314,1,314,317.1714,62000,19664626.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-07,335,1,335,338.3835,62000,20979777.0,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-08,366,1,366,369.6966,62000,22921189.2,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-09,359,1,359,362.6259,62000,22482805.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-10,353,1,353,356.5653,62000,22107048.599999998,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-11,325,1,325,328.2825,62000,20353515.0,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2024-12,303,1,303,306.0603,62000,18975738.599999998,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-01,270,1,270,272.727,62000,16909074.0,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-02,244,1,244,246.4644,62000,15280792.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-03,296,1,296,298.9896,62000,18537355.2,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-04,344,1,344,347.4744,62000,21543412.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-05,290,1,290,292.929,62000,18161598.0,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-06,296,1,296,298.9896,62000,18537355.2,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-07,299,1,299,302.0199,62000,18725233.8,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-08,321,1,321,324.2421,62000,20103010.2,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-09,327,1,327,330.3027,62000,20478767.400000002,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-10,355,1,355,358.5855,62000,22232301.0,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-11,321,1,321,324.2421,62000,20103010.2,DERIVED/SYNTHETIC
+MAT-LAMPS,"Headlamp, rear lamp and signal set",1,1.0101,set,High,Local/imported mixed,45,1,2025-12,306,1,306,309.0906,62000,19163617.2,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-01,284,1,284,286.8684,175000,50201970.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-02,289,1,289,291.9189,175000,51085807.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-03,314,1,314,317.1714,175000,55504995.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-04,373,1,373,376.7673,175000,65934277.49999999,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-05,318,1,318,321.2118,175000,56212065.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-06,314,1,314,317.1714,175000,55504995.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-07,335,1,335,338.3835,175000,59217112.50000001,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-08,366,1,366,369.6966,175000,64696905.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-09,359,1,359,362.6259,175000,63459532.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-10,353,1,353,356.5653,175000,62398927.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-11,325,1,325,328.2825,175000,57449437.50000001,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2024-12,303,1,303,306.0603,175000,53560552.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-01,270,1,270,272.727,175000,47727224.99999999,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-02,244,1,244,246.4644,175000,43131270.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-03,296,1,296,298.9896,175000,52323180.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-04,344,1,344,347.4744,175000,60808020.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-05,290,1,290,292.929,175000,51262574.99999999,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-06,296,1,296,298.9896,175000,52323180.0,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-07,299,1,299,302.0199,175000,52853482.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-08,321,1,321,324.2421,175000,56742367.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-09,327,1,327,330.3027,175000,57802972.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-10,355,1,355,358.5855,175000,62752462.50000001,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-11,321,1,321,324.2421,175000,56742367.5,DERIVED/SYNTHETIC
+MAT-SEAT,Front and rear seat set,1,1.0101,set,High,Local assumed,30,1,2025-12,306,1,306,309.0906,175000,54090855.0,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-01,284,1,284,286.8684,108000,30981787.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-02,289,1,289,291.9189,108000,31527241.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-03,314,1,314,317.1714,108000,34254511.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-04,373,1,373,376.7673,108000,40690868.4,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-05,318,1,318,321.2118,108000,34690874.4,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-06,314,1,314,317.1714,108000,34254511.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-07,335,1,335,338.3835,108000,36545418.0,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-08,366,1,366,369.6966,108000,39927232.8,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-09,359,1,359,362.6259,108000,39163597.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-10,353,1,353,356.5653,108000,38509052.4,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-11,325,1,325,328.2825,108000,35454510.0,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2024-12,303,1,303,306.0603,108000,33054512.4,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-01,270,1,270,272.727,108000,29454515.999999996,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-02,244,1,244,246.4644,108000,26618155.200000003,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-03,296,1,296,298.9896,108000,32290876.8,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-04,344,1,344,347.4744,108000,37527235.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-05,290,1,290,292.929,108000,31636331.999999996,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-06,296,1,296,298.9896,108000,32290876.8,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-07,299,1,299,302.0199,108000,32618149.2,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-08,321,1,321,324.2421,108000,35018146.8,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-09,327,1,327,330.3027,108000,35672691.6,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-10,355,1,355,358.5855,108000,38727234.0,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-11,321,1,321,324.2421,108000,35018146.8,DERIVED/SYNTHETIC
+MAT-DASH,"Dashboard, console and instrument panel set",1,1.0101,set,High,Local/imported mixed,45,1,2025-12,306,1,306,309.0906,108000,33381784.8,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-01,284,1,284,285.41999999999996,105000,29969099.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-02,289,1,289,290.445,105000,30496725.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-03,314,1,314,315.57,105000,33134850.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-04,373,1,373,374.86499999999995,105000,39360824.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-05,318,1,318,319.59,105000,33556950.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-06,314,1,314,315.57,105000,33134850.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-07,335,1,335,336.67499999999995,105000,35350874.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-08,366,1,366,367.83,105000,38622150.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-09,359,1,359,360.79499999999996,105000,37883474.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-10,353,1,353,354.765,105000,37250325.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-11,325,1,325,326.62499999999994,105000,34295624.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2024-12,303,1,303,304.515,105000,31974075.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-01,270,1,270,271.34999999999997,105000,28491749.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-02,244,1,244,245.21999999999997,105000,25748099.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-03,296,1,296,297.47999999999996,105000,31235399.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-04,344,1,344,345.71999999999997,105000,36300600.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-05,290,1,290,291.45,105000,30602250.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-06,296,1,296,297.47999999999996,105000,31235399.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-07,299,1,299,300.49499999999995,105000,31551974.999999996,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-08,321,1,321,322.60499999999996,105000,33873524.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-09,327,1,327,328.635,105000,34506675.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-10,355,1,355,356.775,105000,37461375.0,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-11,321,1,321,322.60499999999996,105000,33873524.99999999,DERIVED/SYNTHETIC
+MAT-AIRBAG,Airbag and restraint system set,1,1.005,set,Critical,Imported/local mixed,90,1,2025-12,306,1,306,307.53,105000,32290649.999999996,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-01,284,1,284,286.8684,112000,32129260.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-02,289,1,289,291.9189,112000,32694916.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-03,314,1,314,317.1714,112000,35523196.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-04,373,1,373,376.7673,112000,42197937.599999994,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-05,318,1,318,321.2118,112000,35975721.6,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-06,314,1,314,317.1714,112000,35523196.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-07,335,1,335,338.3835,112000,37898952.0,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-08,366,1,366,369.6966,112000,41406019.199999996,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-09,359,1,359,362.6259,112000,40614100.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-10,353,1,353,356.5653,112000,39935313.599999994,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-11,325,1,325,328.2825,112000,36767640.0,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2024-12,303,1,303,306.0603,112000,34278753.6,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-01,270,1,270,272.727,112000,30545423.999999996,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-02,244,1,244,246.4644,112000,27604012.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-03,296,1,296,298.9896,112000,33486835.2,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-04,344,1,344,347.4744,112000,38917132.8,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-05,290,1,290,292.929,112000,32808047.999999996,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-06,296,1,296,298.9896,112000,33486835.2,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-07,299,1,299,302.0199,112000,33826228.800000004,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-08,321,1,321,324.2421,112000,36315115.2,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-09,327,1,327,330.3027,112000,36993902.4,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-10,355,1,355,358.5855,112000,40161576.0,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-11,321,1,321,324.2421,112000,36315115.2,DERIVED/SYNTHETIC
+MAT-HVAC,HVAC / air-conditioning system set,1,1.0101,set,High,Local/imported mixed,60,1,2025-12,306,1,306,309.0906,112000,34618147.2,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-01,284,1,1136,1141.7084,28500,32538689.4,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-02,289,1,1156,1161.8089,28500,33111553.65,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-03,314,1,1256,1262.3114,28500,35975874.9,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-04,373,1,1492,1499.4973,28500,42735673.05,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-05,318,1,1272,1278.3918,28500,36434166.300000004,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-06,314,1,1256,1262.3114,28500,35975874.9,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-07,335,1,1340,1346.7335,28500,38381904.75,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-08,366,1,1464,1471.3566,28500,41933663.1,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-09,359,1,1436,1443.2159000000001,28500,41131653.150000006,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-10,353,1,1412,1419.0953000000002,28500,40444216.050000004,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-11,325,1,1300,1306.5325,28500,37236176.25,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2024-12,303,1,1212,1218.0903,28500,34715573.550000004,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-01,270,1,1080,1085.4270000000001,28500,30934669.500000004,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-02,244,1,976,980.9044,28500,27955775.4,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-03,296,1,1184,1189.9496000000001,28500,33913563.6,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-04,344,1,1376,1382.9144000000001,28500,39413060.400000006,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-05,290,1,1160,1165.8290000000002,28500,33226126.500000004,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-06,296,1,1184,1189.9496000000001,28500,33913563.6,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-07,299,1,1196,1202.0099,28500,34257282.15,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-08,321,1,1284,1290.4521,28500,36777884.85,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-09,327,1,1308,1314.5727000000002,28500,37465321.95,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-10,355,1,1420,1427.1355,28500,40673361.75,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-11,321,1,1284,1290.4521,28500,36777884.85,DERIVED/SYNTHETIC
+MAT-TYRE,Tyre,4,4.0201,each,High,Local/imported assumed,30,4,2025-12,306,1,1224,1230.1506000000002,28500,35059292.1,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-01,284,1,1136,1141.7084,21000,23975876.4,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-02,289,1,1156,1161.8089,21000,24397986.9,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-03,314,1,1256,1262.3114,21000,26508539.400000002,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-04,373,1,1492,1499.4973,21000,31489443.3,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-05,318,1,1272,1278.3918,21000,26846227.8,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-06,314,1,1256,1262.3114,21000,26508539.400000002,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-07,335,1,1340,1346.7335,21000,28281403.5,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-08,366,1,1464,1471.3566,21000,30898488.6,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-09,359,1,1436,1443.2159000000001,21000,30307533.900000002,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-10,353,1,1412,1419.0953000000002,21000,29801001.300000004,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-11,325,1,1300,1306.5325,21000,27437182.5,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2024-12,303,1,1212,1218.0903,21000,25579896.3,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-01,270,1,1080,1085.4270000000001,21000,22793967.000000004,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-02,244,1,976,980.9044,21000,20598992.4,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-03,296,1,1184,1189.9496000000001,21000,24988941.6,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-04,344,1,1376,1382.9144000000001,21000,29041202.400000002,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-05,290,1,1160,1165.8290000000002,21000,24482409.000000004,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-06,296,1,1184,1189.9496000000001,21000,24988941.6,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-07,299,1,1196,1202.0099,21000,25242207.9,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-08,321,1,1284,1290.4521,21000,27099494.099999998,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-09,327,1,1308,1314.5727000000002,21000,27606026.700000003,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-10,355,1,1420,1427.1355,21000,29969845.500000004,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-11,321,1,1284,1290.4521,21000,27099494.099999998,DERIVED/SYNTHETIC
+MAT-WHEEL,Wheel rim,4,4.0201,each,Medium,Local/imported assumed,30,4,2025-12,306,1,1224,1230.1506000000002,21000,25833162.600000005,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-01,284,1,284,286.8684,32000,9179788.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-02,289,1,289,291.9189,32000,9341404.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-03,314,1,314,317.1714,32000,10149484.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-04,373,1,373,376.7673,32000,12056553.6,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-05,318,1,318,321.2118,32000,10278777.6,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-06,314,1,314,317.1714,32000,10149484.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-07,335,1,335,338.3835,32000,10828272.0,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-08,366,1,366,369.6966,32000,11830291.2,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-09,359,1,359,362.6259,32000,11604028.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-10,353,1,353,356.5653,32000,11410089.6,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-11,325,1,325,328.2825,32000,10505040.0,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2024-12,303,1,303,306.0603,32000,9793929.6,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-01,270,1,270,272.727,32000,8727264.0,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-02,244,1,244,246.4644,32000,7886860.800000001,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-03,296,1,296,298.9896,32000,9567667.2,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-04,344,1,344,347.4744,32000,11119180.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-05,290,1,290,292.929,32000,9373728.0,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-06,296,1,296,298.9896,32000,9567667.2,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-07,299,1,299,302.0199,32000,9664636.8,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-08,321,1,321,324.2421,32000,10375747.2,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-09,327,1,327,330.3027,32000,10569686.4,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-10,355,1,355,358.5855,32000,11474736.0,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-11,321,1,321,324.2421,32000,10375747.2,DERIVED/SYNTHETIC
+MAT-GLASS-F,Front windshield,1,1.0101,each,High,Local assumed,30,1,2025-12,306,1,306,309.0906,32000,9890899.2,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-01,284,1,284,286.8684,48000,13769683.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-02,289,1,289,291.9189,48000,14012107.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-03,314,1,314,317.1714,48000,15224227.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-04,373,1,373,376.7673,48000,18084830.4,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-05,318,1,318,321.2118,48000,15418166.399999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-06,314,1,314,317.1714,48000,15224227.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-07,335,1,335,338.3835,48000,16242408.000000002,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-08,366,1,366,369.6966,48000,17745436.8,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-09,359,1,359,362.6259,48000,17406043.2,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-10,353,1,353,356.5653,48000,17115134.4,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-11,325,1,325,328.2825,48000,15757560.000000002,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2024-12,303,1,303,306.0603,48000,14690894.399999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-01,270,1,270,272.727,48000,13090895.999999998,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-02,244,1,244,246.4644,48000,11830291.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-03,296,1,296,298.9896,48000,14351500.799999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-04,344,1,344,347.4744,48000,16678771.2,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-05,290,1,290,292.929,48000,14060591.999999998,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-06,296,1,296,298.9896,48000,14351500.799999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-07,299,1,299,302.0199,48000,14496955.200000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-08,321,1,321,324.2421,48000,15563620.799999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-09,327,1,327,330.3027,48000,15854529.600000001,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-10,355,1,355,358.5855,48000,17212104.0,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-11,321,1,321,324.2421,48000,15563620.799999999,DERIVED/SYNTHETIC
+MAT-GLASS-S,Side glass set,1,1.0101,set,Medium,Local assumed,30,1,2025-12,306,1,306,309.0906,48000,14836348.799999999,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-01,284,1,284,286.8684,27000,7745446.8,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-02,289,1,289,291.9189,27000,7881810.3,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-03,314,1,314,317.1714,27000,8563627.8,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-04,373,1,373,376.7673,27000,10172717.1,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-05,318,1,318,321.2118,27000,8672718.6,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-06,314,1,314,317.1714,27000,8563627.8,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-07,335,1,335,338.3835,27000,9136354.5,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-08,366,1,366,369.6966,27000,9981808.2,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-09,359,1,359,362.6259,27000,9790899.3,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-10,353,1,353,356.5653,27000,9627263.1,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-11,325,1,325,328.2825,27000,8863627.5,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2024-12,303,1,303,306.0603,27000,8263628.1,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-01,270,1,270,272.727,27000,7363628.999999999,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-02,244,1,244,246.4644,27000,6654538.800000001,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-03,296,1,296,298.9896,27000,8072719.2,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-04,344,1,344,347.4744,27000,9381808.8,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-05,290,1,290,292.929,27000,7909082.999999999,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-06,296,1,296,298.9896,27000,8072719.2,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-07,299,1,299,302.0199,27000,8154537.3,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-08,321,1,321,324.2421,27000,8754536.7,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-09,327,1,327,330.3027,27000,8918172.9,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-10,355,1,355,358.5855,27000,9681808.5,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-11,321,1,321,324.2421,27000,8754536.7,DERIVED/SYNTHETIC
+MAT-GLASS-R,Rear windshield,1,1.0101,each,Medium,Local assumed,30,1,2025-12,306,1,306,309.0906,27000,8345446.2,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-01,284,1,284,286.8684,76000,21801998.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-02,289,1,289,291.9189,76000,22185836.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-03,314,1,314,317.1714,76000,24105026.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-04,373,1,373,376.7673,76000,28634314.799999997,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-05,318,1,318,321.2118,76000,24412096.799999997,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-06,314,1,314,317.1714,76000,24105026.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-07,335,1,335,338.3835,76000,25717146.000000004,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-08,366,1,366,369.6966,76000,28096941.599999998,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-09,359,1,359,362.6259,76000,27559568.4,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-10,353,1,353,356.5653,76000,27098962.799999997,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-11,325,1,325,328.2825,76000,24949470.000000004,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2024-12,303,1,303,306.0603,76000,23260582.799999997,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-01,270,1,270,272.727,76000,20727251.999999996,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-02,244,1,244,246.4644,76000,18731294.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-03,296,1,296,298.9896,76000,22723209.6,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-04,344,1,344,347.4744,76000,26408054.4,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-05,290,1,290,292.929,76000,22262603.999999996,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-06,296,1,296,298.9896,76000,22723209.6,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-07,299,1,299,302.0199,76000,22953512.400000002,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-08,321,1,321,324.2421,76000,24642399.599999998,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-09,327,1,327,330.3027,76000,25103005.200000003,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-10,355,1,355,358.5855,76000,27252498.000000004,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-11,321,1,321,324.2421,76000,24642399.599999998,DERIVED/SYNTHETIC
+MAT-BUMP,Front/rear bumper and grille set,1,1.0101,set,Medium,Local assumed,30,1,2025-12,306,1,306,309.0906,76000,23490885.599999998,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-01,284,1,5112,5325.0,1850,9851250.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-02,289,1,5202,5418.75,1850,10024687.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-03,314,1,5652,5887.5,1850,10891875.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-04,373,1,6714,6993.75,1850,12938437.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-05,318,1,5724,5962.5,1850,11030625.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-06,314,1,5652,5887.5,1850,10891875.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-07,335,1,6030,6281.25,1850,11620312.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-08,366,1,6588,6862.5,1850,12695625.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-09,359,1,6462,6731.25,1850,12452812.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-10,353,1,6354,6618.75,1850,12244687.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-11,325,1,5850,6093.75,1850,11273437.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2024-12,303,1,5454,5681.25,1850,10510312.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-01,270,1,4860,5062.5,1850,9365625.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-02,244,1,4392,4575.0,1850,8463750.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-03,296,1,5328,5550.0,1850,10267500.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-04,344,1,6192,6450.0,1850,11932500.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-05,290,1,5220,5437.5,1850,10059375.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-06,296,1,5328,5550.0,1850,10267500.0,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-07,299,1,5382,5606.25,1850,10371562.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-08,321,1,5778,6018.75,1850,11134687.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-09,327,1,5886,6131.25,1850,11342812.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-10,355,1,6390,6656.25,1850,12314062.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-11,321,1,5778,6018.75,1850,11134687.5,DERIVED/SYNTHETIC
+MAT-PAINT,Paint and coating materials,18,18.75,litre,High,Local/imported mixed,30,18,2025-12,306,1,5508,5737.5,1850,10614375.0,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-01,284,1,1420,1463.9064,2200,3220594.08,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-02,289,1,1445,1489.6794,2200,3277294.68,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-03,314,1,1570,1618.5444,2200,3560797.68,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-04,373,1,1865,1922.6658000000002,2200,4229864.760000001,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-05,318,1,1590,1639.1628,2200,3606158.16,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-06,314,1,1570,1618.5444,2200,3560797.68,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-07,335,1,1675,1726.7910000000002,2200,3798940.2,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-08,366,1,1830,1886.5836000000002,2200,4150483.9200000004,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-09,359,1,1795,1850.5014,2200,4071103.08,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-10,353,1,1765,1819.5738000000001,2200,4003062.3600000003,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-11,325,1,1625,1675.2450000000001,2200,3685539.0000000005,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2024-12,303,1,1515,1561.8438,2200,3436056.3600000003,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-01,270,1,1350,1391.7420000000002,2200,3061832.4000000004,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-02,244,1,1220,1257.7224,2200,2766989.2800000003,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-03,296,1,1480,1525.7616,2200,3356675.52,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-04,344,1,1720,1773.1824000000001,2200,3901001.2800000003,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-05,290,1,1450,1494.834,2200,3288634.8000000003,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-06,296,1,1480,1525.7616,2200,3356675.52,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-07,299,1,1495,1541.2254,2200,3390695.88,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-08,321,1,1605,1654.6266,2200,3640178.52,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-09,327,1,1635,1685.5542,2200,3708219.24,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-10,355,1,1775,1829.883,2200,4025742.6,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-11,321,1,1605,1654.6266,2200,3640178.52,DERIVED/SYNTHETIC
+MAT-ADH,"Adhesive, sealant and bonding materials",5,5.1546,kg,High,Local/imported mixed,30,5,2025-12,306,1,1530,1577.3076,2200,3470076.72,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-01,284,1,284,286.8684,22000,6311104.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-02,289,1,289,291.9189,22000,6422215.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-03,314,1,314,317.1714,22000,6977770.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-04,373,1,373,376.7673,22000,8288880.6,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-05,318,1,318,321.2118,22000,7066659.6,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-06,314,1,314,317.1714,22000,6977770.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-07,335,1,335,338.3835,22000,7444437.000000001,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-08,366,1,366,369.6966,22000,8133325.2,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-09,359,1,359,362.6259,22000,7977769.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-10,353,1,353,356.5653,22000,7844436.6,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-11,325,1,325,328.2825,22000,7222215.000000001,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2024-12,303,1,303,306.0603,22000,6733326.6,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-01,270,1,270,272.727,22000,5999993.999999999,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-02,244,1,244,246.4644,22000,5422216.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-03,296,1,296,298.9896,22000,6577771.2,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-04,344,1,344,347.4744,22000,7644436.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-05,290,1,290,292.929,22000,6444437.999999999,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-06,296,1,296,298.9896,22000,6577771.2,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-07,299,1,299,302.0199,22000,6644437.8,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-08,321,1,321,324.2421,22000,7133326.2,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-09,327,1,327,330.3027,22000,7266659.4,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-10,355,1,355,358.5855,22000,7888881.000000001,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-11,321,1,321,324.2421,22000,7133326.2,DERIVED/SYNTHETIC
+MAT-FAST,Fastener and clip kit,1,1.0101,kit,Medium,Local/imported mixed,21,1,2025-12,306,1,306,309.0906,22000,6799993.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-01,284,1,284,289.79359999999997,14500,4202007.199999999,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-02,289,1,289,294.8956,14500,4275986.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-03,314,1,314,320.4056,14500,4645881.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-04,373,1,373,380.6092,14500,5518833.399999999,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-05,318,1,318,324.4872,14500,4705064.399999999,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-06,314,1,314,320.4056,14500,4645881.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-07,335,1,335,341.834,14500,4956593.0,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-08,366,1,366,373.46639999999996,14500,5415262.8,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-09,359,1,359,366.3236,14500,5311692.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-10,353,1,353,360.2012,14500,5222917.399999999,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-11,325,1,325,331.63,14500,4808635.0,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2024-12,303,1,303,309.1812,14500,4483127.399999999,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-01,270,1,270,275.508,14500,3994865.9999999995,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-02,244,1,244,248.9776,14500,3610175.1999999997,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-03,296,1,296,302.03839999999997,14500,4379556.8,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-04,344,1,344,351.0176,14500,5089755.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-05,290,1,290,295.916,14500,4290782.0,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-06,296,1,296,302.03839999999997,14500,4379556.8,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-07,299,1,299,305.0996,14500,4423944.2,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-08,321,1,321,327.5484,14500,4749451.8,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-09,327,1,327,333.6708,14500,4838226.6,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-10,355,1,355,362.242,14500,5252509.0,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-11,321,1,321,327.5484,14500,4749451.8,DERIVED/SYNTHETIC
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",1,1.0204,lot,Medium,Local/imported mixed,21,1,2025-12,306,1,306,312.2424,14500,4527514.8,DERIVED/SYNTHETIC
