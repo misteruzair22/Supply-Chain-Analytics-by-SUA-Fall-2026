@@ -1,0 +1,9 @@
+supplier_category_id,category_description,supplier_type,provenance_tag,source_or_assumption
+SUP-CAT-LOCAL-METAL,"Steel stampings, body panels and fabricated parts",Local vendor / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-LOCAL-PLASTIC,"Plastic trim, bumpers and interior parts",Local vendor / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-LOCAL-RUBBER,"Tyres, seals and rubber parts",Local/imported mix / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-POWERTRAIN,"Engine, CVT, driveline and control parts",Imported/local mix / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-ELECTRONICS,"ECU, sensors, harness and lighting",Imported/local mix / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-GLASS,Automotive glass,Local vendor / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-CHEMICAL,"Paint, adhesive, oils and fluids",Local/imported mix / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted
+SUP-CAT-MRO,"Equipment spares, tooling and maintenance consumables",Local/imported mix / assumed,ASSUMED,Category map for synthetic procurement records; no actual supplier names or contracts asserted

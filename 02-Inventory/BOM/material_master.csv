@@ -1,0 +1,34 @@
+material_id,material_name,base_uom,unit_cost_PKR,low_cost_PKR,high_cost_PKR,criticality,sourcing_type,lead_time_days,MOQ,provenance_tag,source_or_assumption
+MAT-ENG-BLOCK,Engine long block / short-engine assembly,each,330000,280000,390000,Critical,Imported/local mixed,75,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-ENG-HEAD,Cylinder head and valve-train assembly,each,98000,80000,120000,High,Imported/local mixed,60,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-FUEL,Fuel injection and pump set,set,48000,38000,60000,High,Imported/local mixed,60,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-ENG-SENS,Engine sensors and control subcomponents,set,32000,24000,42000,Critical,Imported,90,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-EXH,Exhaust system assembly,set,29000,22000,38000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-CVT,CVT transmission assembly,each,390000,330000,470000,Critical,Imported/local mixed,90,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-DRIVE,Drive shafts / half-shafts,each,26000,21000,33000,High,Local/imported assumed,45,2,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-TRN-MOUNT,Transmission and engine mounting set,set,18000,14000,24000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-BODY,Body shell / welded body structure,each,360000,300000,430000,Critical,Local/imported mixed,45,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-DOOR,Door outer/inner panel set,each,27000,22000,35000,High,Local assumed,30,4,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-HOOD,Bonnet and boot lid set,set,78000,62000,95000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-SUBFRAME,Front/rear subframe and cross-member set,set,85000,70000,105000,High,Local/imported mixed,45,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-SUSP,Suspension and shock absorber set,set,118000,95000,145000,High,Local/imported mixed,45,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-STEER,Electric power steering assembly,each,72000,58000,90000,Critical,Imported/local mixed,75,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-BRAKE,"Brake system (disc/drum, booster, ABS-related parts)",set,112000,90000,140000,Critical,Local/imported mixed,60,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-BATT,12V battery,each,30000,25000,37000,High,Local assumed,21,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-ECU,Electronic control modules / ECU set,set,96000,78000,120000,Critical,Imported,90,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-HARNESS,Vehicle wiring harness set,set,68000,55000,85000,Critical,Local/imported mixed,60,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-LAMPS,"Headlamp, rear lamp and signal set",set,62000,50000,78000,High,Local/imported mixed,45,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-SEAT,Front and rear seat set,set,175000,145000,215000,High,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-DASH,"Dashboard, console and instrument panel set",set,108000,85000,135000,High,Local/imported mixed,45,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-AIRBAG,Airbag and restraint system set,set,105000,85000,130000,Critical,Imported/local mixed,90,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-HVAC,HVAC / air-conditioning system set,set,112000,90000,140000,High,Local/imported mixed,60,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-TYRE,Tyre,each,28500,24000,35000,High,Local/imported assumed,30,4,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-WHEEL,Wheel rim,each,21000,17000,26000,Medium,Local/imported assumed,30,4,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-GLASS-F,Front windshield,each,32000,26000,40000,High,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-GLASS-S,Side glass set,set,48000,38000,60000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-GLASS-R,Rear windshield,each,27000,22000,34000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-BUMP,Front/rear bumper and grille set,set,76000,60000,95000,Medium,Local assumed,30,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-PAINT,Paint and coating materials,litre,1850,1450,2300,High,Local/imported mixed,30,18,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-ADH,"Adhesive, sealant and bonding materials",kg,2200,1700,2800,High,Local/imported mixed,30,5,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-FAST,Fastener and clip kit,kit,22000,17000,28000,Medium,Local/imported mixed,21,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data
+MAT-FLUID,"Initial oils, coolant and brake-fluid fill",lot,14500,11000,18000,Medium,Local/imported mixed,21,1,ASSUMED,Illustrative teaching estimate; must be replaced with verified supplier/engineering data

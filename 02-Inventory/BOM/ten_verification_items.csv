@@ -1,0 +1,11 @@
+verification_no,item_to_verify
+1,"Confirm whether the model should cover final assembly only or include body joining, paint and progressive manufacturing."
+2,Confirm the exact Honda City 1.2L variant/model year and whether CVT is the intended variant.
+3,"Obtain engineering-approved component names, quantities and alternates from the approved product BOM."
+4,"Verify which assemblies/components are locally sourced, imported or supplied as CKD kits."
+5,"Verify component UOMs, pack sizes, conversion factors and production yield/scrap rates."
+6,Replace illustrative unit costs with approved standard costs or documented supplier quotations.
+7,"Validate supplier lead times, lead-time variability, MOQ, order multiples and reliability from PO history."
+8,"Confirm actual plant routing, work centres, line sequence and capacity constraints."
+9,Obtain equipment register and maintenance BOM to validate equipment-to-MRO links.
+10,"Confirm warehouse/site/bin structure, storage capacity and inventory policy parameters."

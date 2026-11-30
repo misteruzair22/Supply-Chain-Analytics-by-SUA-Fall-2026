@@ -1,0 +1,13 @@
+flowchart TD
+A[Supplier deliveries and receiving inspection] --> B[Body joining / body-in-white]
+B --> C[Surface preparation and paint]
+C --> D[Powertrain subassembly: engine and CVT]
+D --> E[Chassis, suspension, steering and brake fitment]
+E --> F[Electrical, dashboard, seating and HVAC fitment]
+F --> G[Glass, wheels, tyres and exterior trim]
+G --> H[Final assembly, fluid fill and torque checks]
+H --> I[End-of-line quality inspection and release]
+J[Equipment and MRO maintenance] -. supports .-> B
+J -. supports .-> C
+J -. supports .-> D
+J -. supports .-> H

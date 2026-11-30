@@ -1,0 +1,2 @@
+bom_id,version,effective_from,parent_sku,parent_name,output_basis_qty,output_basis_uom,status,provenance_tag,source_or_assumption
+BOM-HCAR-CITY12L-001,1.0-DRAFT,2026-12-01,HCAR-CITY12L-FG,Honda City 1.2L (illustrative finished vehicle),1,vehicle,DRAFT - STUDENT APPROVAL REQUIRED,ASSUMED,Teaching-model BOM; not Honda Atlas confidential engineering data

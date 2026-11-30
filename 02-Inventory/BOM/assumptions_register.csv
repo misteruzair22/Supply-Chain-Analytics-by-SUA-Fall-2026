@@ -1,0 +1,13 @@
+assumption_id,topic,statement,provenance_tag,evidence_or_basis,verification_action
+A01,Product identity,Honda City 1.2L is selected product,REAL,Honda Atlas Annual Report 2026; Honda Pakistan official product page,Product scope only
+A02,Plant location,"Manga Mandi, Lahore manufacturing facility",REAL,Honda Atlas interim report FY2026/27; official company reports,Use as modeled plant location
+A03,Manufacturing scope,"Progressive manufacturing / assembly scope represented as body, paint, subassembly, trim and final assembly stages",ASSUMED,Public company disclosure confirms assembly/progressive manufacturing; exact routing not disclosed,Validate actual plant routing
+A04,BOM quantities,Illustrative component quantities per finished vehicle,ASSUMED,No public engineering BOM available,Replace with engineering-approved BOM
+A05,Unit costs,Illustrative PKR unit costs and low/base/high bands,ASSUMED,No verified product-level procurement prices available,Replace with quotations or costed BOM
+A06,Sourcing classes,Local/imported mix by component family,ASSUMED,Company reports localization and local vendor development generally; component-level sourcing not public,Verify component sourcing
+A07,Lead times and MOQ,Illustrative supplier lead times and minimum order quantities,ASSUMED,No supplier-level public lead-time data,Replace with PO history
+A08,Scrap/yield,Illustrative scrap allowances by component family,ASSUMED,No process-yield data publicly disclosed,Validate with production/quality
+A09,Equipment,Generic equipment classes and MRO links,ASSUMED,No public plant asset register or maintenance BOM available,Validate with maintenance
+A10,Finished output conversion,1 vehicle = 1 finished output unit,DERIVED,Selected product definition,No pack conversion required
+A11,Plant scale context,"50,000 annual capacity; FY2026 production 26,430; sales 25,621",REAL,"Honda Atlas Annual Report 2026, plant capacity and operating statistics",Company-wide context; not City-specific
+A12,City powertrain anchor,"1,199 cc engine; CVT specification",REAL,Honda Pakistan official City 1.2L specifications,"Supports product identity only, not component BOM quantities"

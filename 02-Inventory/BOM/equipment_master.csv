@@ -1,0 +1,8 @@
+equipment_id,equipment_name,process_area,provenance_tag,typical_mro_items,source_or_assumption
+EQ-01,Body joining fixture / welding equipment,Body shop,ASSUMED,"Fixtures, clamps, welding consumables, electrodes, tips",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-02,Paint booth and curing equipment,Paint shop,ASSUMED,"Filters, spray-gun seals, pump seals, booth consumables",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-03,Powertrain assembly tools,Powertrain subassembly,ASSUMED,"Torque-tool calibration parts, sockets, seals",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-04,Vehicle lift / underbody conveyor,Chassis fitment,ASSUMED,"Rollers, bearings, chains, hydraulic seals",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-05,Torque-controlled fastening tools,Final assembly,ASSUMED,"Sockets, transducers, calibration kits",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-06,Diagnostic and end-of-line test equipment,Quality / EOL,ASSUMED,"Cables, probes, connectors, calibration standards",Generic automotive assembly equipment class; actual Honda Atlas asset register not public
+EQ-07,Air compressor and pneumatic system,Plant utilities,ASSUMED,"Filters, belts, oil, valves, pneumatic seals",Generic automotive assembly equipment class; actual Honda Atlas asset register not public

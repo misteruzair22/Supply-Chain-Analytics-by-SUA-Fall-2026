@@ -1,0 +1,9 @@
+routing_id,sequence,process_stage,input_scope,process_description,provenance_tag
+ROUTE-01,1,Inbound receiving and supplier quality,Purchased components,"Receiving inspection, documentation and traceability",ASSUMED
+ROUTE-02,2,Body shop / body joining,Body shell and closures,Illustrative body joining and dimensional checks; exact plant process to verify,ASSUMED
+ROUTE-03,3,Surface preparation and paint,"Body shell, paint and coating consumables","Cleaning, pretreatment, coating and curing; exact line configuration to verify",ASSUMED
+ROUTE-04,4,Powertrain and driveline subassembly,Engine and CVT assemblies,Subassembly and verification of engine/transmission interfaces,ASSUMED
+ROUTE-05,5,Chassis and underbody fitment,"Suspension, steering, brake and driveline","Fitment, torque control and inspection",ASSUMED
+ROUTE-06,6,"Trim, electrical and interior fitment","Harness, ECU, lamps, seats, dashboard, HVAC","Electrical connection, trim fitment and functional checks",ASSUMED
+ROUTE-07,7,"Glass, wheels and exterior fitment","Glazing, wheels, tyres, bumpers and trim","Fitment, alignment and sealing checks",ASSUMED
+ROUTE-08,8,Final assembly and end-of-line inspection,Complete vehicle,"Fluid fill, software/diagnostic checks, road/functional inspection and release",ASSUMED
